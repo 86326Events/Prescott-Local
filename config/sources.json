@@ -34,7 +34,8 @@
     "Yavapai",
     "Chino Valley",
     "Dewey",
-    "Humboldt"
+    "Humboldt",
+    "Paulden"
    ]
   },
   {
@@ -43,6 +44,37 @@
    "url": "https://patch.com/arizona/prescott-az/rss",
    "category": "local",
    "link": "https://patch.com/arizona/prescott-az"
+  },
+  {
+   "name": "Prescott Valley Tribune",
+   "type": "rss",
+   "url": "https://pvtrib.com/feed/",
+   "category": "local",
+   "link": "https://pvtrib.com/"
+  },
+  {
+   "name": "Patch Chino Valley",
+   "type": "rss",
+   "url": "https://patch.com/arizona/chino-valley-az/rss",
+   "category": "local",
+   "link": "https://patch.com/arizona/chino-valley-az"
+  },
+  {
+   "name": "Patch Prescott Valley",
+   "type": "rss",
+   "url": "https://patch.com/arizona/prescottvalley/rss",
+   "category": "local",
+   "link": "https://patch.com/arizona/prescottvalley"
+  },
+  {
+   "name": "Yavapai County District 5",
+   "type": "html",
+   "url": "https://www.yavapaiaz.gov/County-Government/Board-of-Supervisors/Districts/District-5/District-5-News",
+   "link_pattern": "/District-5-News/",
+   "min_title_chars": 15,
+   "max_items": 10,
+   "category": "county",
+   "link": "https://www.yavapaiaz.gov/County-Government/Board-of-Supervisors/Districts/District-5/District-5-News"
   }
  ],
  "alerts": [],
