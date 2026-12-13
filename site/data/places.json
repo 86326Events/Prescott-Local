@@ -3957,6 +3957,19 @@
   "source": "OpenStreetMap"
  },
  {
+  "id": "cur-chamber",
+  "name": "Prescott Chamber of Commerce",
+  "category": "services",
+  "address": "117 W Goodwin St, Prescott, AZ 86303",
+  "phone": "(928) 445-2000",
+  "website": "https://www.prescott.org",
+  "hours": "Dec to Feb: Mon to Fri 9 AM to 4 PM, Sat 10 AM to 2 PM, closed Sun. Mar to Nov: Mon to Fri 9 AM to 5 PM, Sat and Sun 10 AM to 2 PM.",
+  "description": "Visitor Information Center and business networking. Runs the Christmas Parade and lists chamber and community events.",
+  "lat": null,
+  "lon": null,
+  "source": "Curated"
+ },
+ {
   "id": "cur-city-hall",
   "name": "Prescott City Hall",
   "category": "services",
@@ -4052,10 +4065,10 @@
   "name": "Prescott Police Department",
   "category": "services",
   "address": "222 S Marina St, Prescott, AZ",
-  "phone": "",
-  "website": "https://prescott-az.gov/",
+  "phone": "Non-emergency 928-445-3131. Emergency 911.",
+  "website": "https://www.prescottpolice.org",
   "hours": "",
-  "description": "City police department. Call 911 in an emergency.",
+  "description": "City police department. Report a crime, find programs and sign up for alerts on the website. Call 911 in an emergency.",
   "lat": null,
   "lon": null,
   "source": "Curated"

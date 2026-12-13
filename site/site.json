@@ -60,6 +60,34 @@
   {
    "label": "Prescott Valley: jobs",
    "url": "https://www.governmentjobs.com/careers/prescottvalleyaz"
+  },
+  {
+   "label": "Prescott Police: report a crime",
+   "url": "https://www.prescottpolice.org/reporting/"
+  },
+  {
+   "label": "Prescott Police: programs and alerts",
+   "url": "https://www.prescottpolice.org/programs/"
+  },
+  {
+   "label": "Prescott Chamber: community events calendar",
+   "url": "https://web.prescott.org/events?ce=true&view=listMonth"
+  },
+  {
+   "label": "Prescott Chamber: visitor information",
+   "url": "https://www.prescott.org/visitor-information-center.html"
+  },
+  {
+   "label": "Road conditions (AZ 511)",
+   "url": "https://www.az511.gov/"
+  },
+  {
+   "label": "ADOT projects near Prescott",
+   "url": "https://azdot.gov/projects/northwest-district-projects/state-route-69-prescott-lake-parkway-frontier-village"
+  },
+  {
+   "label": "Yavapai County",
+   "url": "https://www.yavapaiaz.gov"
   }
  ],
  "categories": [
