@@ -2,9 +2,27 @@
  {
   "date": "2026-12-13",
   "subject": "Prescott Local · Sunday, Dec 13",
-  "weather": "Overnight: 19°F, Clear.",
+  "weather": "Today: 43°F, Sunny.",
   "alerts": [],
   "news": [
+   {
+    "title": "AZ General ACE in Chino Valley earns Retailer of the Year honors",
+    "url": "https://www.dcourier.com/news/az-general-ace-in-chino-valley-earns-retailer-of-the-year-honors/article_88d4f876-bc2b-46de-ad1e-a255afca39bb.html",
+    "source": "Daily Courier",
+    "summary": "State Rep. Selina Bliss visited Chino Valley on Dec. 4 to present the Arizona Retailer of the Year Award for Legislative District 1 to Brenda Sheets, owner of AZ General Ace Hardware Supply."
+   },
+   {
+    "title": "PV mayor kicks off third term",
+    "url": "https://www.dcourier.com/news/pv-mayor-kicks-off-third-term/article_1a771659-19c6-4b7f-8b0d-6adb39b4dc11.html",
+    "source": "Daily Courier",
+    "summary": "Kell Palguta was sworn in for a third term as mayor of Prescott Valley last week, setting the stage for an administration that will run through 2030."
+   },
+   {
+    "title": "Santa’s Mailbox Trail wraps up a season of holiday cheer and community spirit",
+    "url": "https://www.dcourier.com/news/santa-s-mailbox-trail-wraps-up-a-season-of-holiday-cheer-and-community-spirit/article_960b5902-fb06-4685-8a9c-fcbe554771fc.html",
+    "source": "Daily Courier",
+    "summary": "The spirit of Christmas came alive throughout the greater Prescott area this holiday season as The Daily Courier’s Santa’s Mailbox Trail brought together local businesses, families and community members for a festive…"
+   },
    {
     "title": "New Planning & Zoning Commissioners Selected",
     "url": "https://www.prescottvalley-az.gov/news_detail_T20_R690.php",
@@ -20,24 +38,6 @@
    {
     "title": "PV Selects New Finance Director",
     "url": "https://www.prescottvalley-az.gov/news_detail_T20_R675.php",
-    "source": "Town of Prescott Valley",
-    "summary": ""
-   },
-   {
-    "title": "PV Selects New Utilities Director, Josef Kennis",
-    "url": "https://www.prescottvalley-az.gov/news_detail_T20_R644.php",
-    "source": "Town of Prescott Valley",
-    "summary": ""
-   },
-   {
-    "title": "Ready to make a difference? Join A Board or Commission",
-    "url": "https://www.prescottvalley-az.gov/news_detail_T20_R483.php",
-    "source": "Town of Prescott Valley",
-    "summary": ""
-   },
-   {
-    "title": "Explore What's Being Built Around Town",
-    "url": "https://www.prescottvalley-az.gov/news_detail_T20_R599.php",
     "source": "Town of Prescott Valley",
     "summary": ""
    }
@@ -100,7 +100,7 @@
     "url": "https://prescottpl.librarycalendar.com/event/librarian-charge-handbook-12854"
    }
   ],
-  "markdown": "Good morning, Prescott. Here is what is happening for Sunday, December 13.\n\n**Weather.** Overnight: 19°F, Clear.\n\n## In the news\n- [New Planning & Zoning Commissioners Selected](https://www.prescottvalley-az.gov/news_detail_T20_R690.php) (Town of Prescott Valley)\n- [Committed to Online Security](https://www.prescottvalley-az.gov/news_detail_T20_R680.php) (Town of Prescott Valley)\n- [PV Selects New Finance Director](https://www.prescottvalley-az.gov/news_detail_T20_R675.php) (Town of Prescott Valley)\n- [PV Selects New Utilities Director, Josef Kennis](https://www.prescottvalley-az.gov/news_detail_T20_R644.php) (Town of Prescott Valley)\n- [Ready to make a difference? Join A Board or Commission](https://www.prescottvalley-az.gov/news_detail_T20_R483.php) (Town of Prescott Valley)\n- [Explore What's Being Built Around Town](https://www.prescottvalley-az.gov/news_detail_T20_R599.php) (Town of Prescott Valley)\n\n## This week\n- **Sun Dec 13** [CoffeeHouse Concert: Eric Ramsey](https://prescottpl.librarycalendar.com/event/coffeehouse-concert-1701) · 2:00 PM – 3:30 PM · 215 E Goodwin St, Prescott, AZ, 86303, US\n- **Tue Dec 15** [Book-A-Librarian: Tech Help](https://prescottpl.librarycalendar.com/event/copy-book-librarian-tech-help-9175) · 10:00 AM – 10:30 AM · 215 E Goodwin St, Prescott, AZ, 86303, US\n- **Tue Dec 15** [Game & Gab](https://prescottpl.librarycalendar.com/event/copy-game-gab-13899) · 2:00 PM – 3:30 PM · 215 E Goodwin St, Prescott, AZ, 86303, US\n- **Tue Dec 15** [Teen Advisory Group (TAG)](https://prescottpl.librarycalendar.com/event/teen-advisory-group-tag-9718) · 4:00 PM – 5:00 PM · 215 E Goodwin St, Prescott, AZ, 86303, US\n- **Tue Dec 15** [Healingstrong.org](https://prescottpl.librarycalendar.com/event/healingstrongorg-13177) · 5:30 PM – 7:30 PM · 215 E Goodwin St, Prescott, AZ, 86303, US\n- **Wed Dec 16** [A Common Endeavor](https://prescottpl.librarycalendar.com/event/common-endeavor-13184) · 9:45 AM – 11:30 AM · 215 E Goodwin St, Prescott, AZ, 86303, US\n- **Wed Dec 16** [Baby and Me Storytime](https://prescottpl.librarycalendar.com/event/baby-and-me-storytime-11753) · 10:00 AM – 10:30 AM · 215 E Goodwin St, Prescott, AZ, 86303, US\n- **Wed Dec 16** [Librarian In Charge Handbook](https://prescottpl.librarycalendar.com/event/librarian-charge-handbook-12854) · 10:00 AM – 11:00 AM · 215 E Goodwin St, Prescott, AZ, 86303, US\n\nKnow of an event or a business we are missing? Submit it on the site and it will show up in the next issue."
+  "markdown": "Good morning, Prescott. Here is what is happening for Sunday, December 13.\n\n**Weather.** Today: 43°F, Sunny.\n\n## In the news\n- [AZ General ACE in Chino Valley earns Retailer of the Year honors](https://www.dcourier.com/news/az-general-ace-in-chino-valley-earns-retailer-of-the-year-honors/article_88d4f876-bc2b-46de-ad1e-a255afca39bb.html) (Daily Courier)\n- [PV mayor kicks off third term](https://www.dcourier.com/news/pv-mayor-kicks-off-third-term/article_1a771659-19c6-4b7f-8b0d-6adb39b4dc11.html) (Daily Courier)\n- [Santa’s Mailbox Trail wraps up a season of holiday cheer and community spirit](https://www.dcourier.com/news/santa-s-mailbox-trail-wraps-up-a-season-of-holiday-cheer-and-community-spirit/article_960b5902-fb06-4685-8a9c-fcbe554771fc.html) (Daily Courier)\n- [New Planning & Zoning Commissioners Selected](https://www.prescottvalley-az.gov/news_detail_T20_R690.php) (Town of Prescott Valley)\n- [Committed to Online Security](https://www.prescottvalley-az.gov/news_detail_T20_R680.php) (Town of Prescott Valley)\n- [PV Selects New Finance Director](https://www.prescottvalley-az.gov/news_detail_T20_R675.php) (Town of Prescott Valley)\n\n## This week\n- **Sun Dec 13** [CoffeeHouse Concert: Eric Ramsey](https://prescottpl.librarycalendar.com/event/coffeehouse-concert-1701) · 2:00 PM – 3:30 PM · 215 E Goodwin St, Prescott, AZ, 86303, US\n- **Tue Dec 15** [Book-A-Librarian: Tech Help](https://prescottpl.librarycalendar.com/event/copy-book-librarian-tech-help-9175) · 10:00 AM – 10:30 AM · 215 E Goodwin St, Prescott, AZ, 86303, US\n- **Tue Dec 15** [Game & Gab](https://prescottpl.librarycalendar.com/event/copy-game-gab-13899) · 2:00 PM – 3:30 PM · 215 E Goodwin St, Prescott, AZ, 86303, US\n- **Tue Dec 15** [Teen Advisory Group (TAG)](https://prescottpl.librarycalendar.com/event/teen-advisory-group-tag-9718) · 4:00 PM – 5:00 PM · 215 E Goodwin St, Prescott, AZ, 86303, US\n- **Tue Dec 15** [Healingstrong.org](https://prescottpl.librarycalendar.com/event/healingstrongorg-13177) · 5:30 PM – 7:30 PM · 215 E Goodwin St, Prescott, AZ, 86303, US\n- **Wed Dec 16** [A Common Endeavor](https://prescottpl.librarycalendar.com/event/common-endeavor-13184) · 9:45 AM – 11:30 AM · 215 E Goodwin St, Prescott, AZ, 86303, US\n- **Wed Dec 16** [Baby and Me Storytime](https://prescottpl.librarycalendar.com/event/baby-and-me-storytime-11753) · 10:00 AM – 10:30 AM · 215 E Goodwin St, Prescott, AZ, 86303, US\n- **Wed Dec 16** [Librarian In Charge Handbook](https://prescottpl.librarycalendar.com/event/librarian-charge-handbook-12854) · 10:00 AM – 11:00 AM · 215 E Goodwin St, Prescott, AZ, 86303, US\n\nKnow of an event or a business we are missing? Submit it on the site and it will show up in the next issue."
  },
  {
   "date": "2026-12-12",
