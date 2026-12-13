@@ -2,7 +2,7 @@
  {
   "date": "2026-12-12",
   "subject": "Prescott Local · Saturday, Dec 12",
-  "weather": "",
+  "weather": "Tonight: 19°F, Clear.",
   "alerts": [],
   "news": [
    {
@@ -38,13 +38,62 @@
   ],
   "events": [
    {
-    "title": "Curbside Christmas Tree Collection",
-    "date": "2027-01-04",
-    "time": "",
-    "location": "Curbside, city solid waste customers",
-    "url": "https://prescott-az.gov/curbside-christmas-tree-collection-january-4-7-2027/"
+    "title": "CoffeeHouse Concert: Eric Ramsey",
+    "date": "2026-12-13",
+    "time": "2:00 PM – 3:30 PM",
+    "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+    "url": "https://prescottpl.librarycalendar.com/event/coffeehouse-concert-1701"
+   },
+   {
+    "title": "Book-A-Librarian: Tech Help",
+    "date": "2026-12-15",
+    "time": "10:00 AM – 10:30 AM",
+    "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+    "url": "https://prescottpl.librarycalendar.com/event/copy-book-librarian-tech-help-9175"
+   },
+   {
+    "title": "Game & Gab",
+    "date": "2026-12-15",
+    "time": "2:00 PM – 3:30 PM",
+    "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+    "url": "https://prescottpl.librarycalendar.com/event/copy-game-gab-13899"
+   },
+   {
+    "title": "Teen Advisory Group (TAG)",
+    "date": "2026-12-15",
+    "time": "4:00 PM – 5:00 PM",
+    "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+    "url": "https://prescottpl.librarycalendar.com/event/teen-advisory-group-tag-9718"
+   },
+   {
+    "title": "Healingstrong.org",
+    "date": "2026-12-15",
+    "time": "5:30 PM – 7:30 PM",
+    "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+    "url": "https://prescottpl.librarycalendar.com/event/healingstrongorg-13177"
+   },
+   {
+    "title": "A Common Endeavor",
+    "date": "2026-12-16",
+    "time": "9:45 AM – 11:30 AM",
+    "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+    "url": "https://prescottpl.librarycalendar.com/event/common-endeavor-13184"
+   },
+   {
+    "title": "Baby and Me Storytime",
+    "date": "2026-12-16",
+    "time": "10:00 AM – 10:30 AM",
+    "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+    "url": "https://prescottpl.librarycalendar.com/event/baby-and-me-storytime-11753"
+   },
+   {
+    "title": "Librarian In Charge Handbook",
+    "date": "2026-12-16",
+    "time": "10:00 AM – 11:00 AM",
+    "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+    "url": "https://prescottpl.librarycalendar.com/event/librarian-charge-handbook-12854"
    }
   ],
-  "markdown": "Good morning, Prescott. Here is what is happening for Saturday, December 12.\n\n## In the news\n- [CDBG Training](https://prescott-az.gov/cdbg-training/) (City of Prescott)\n- [In Case You Missed It with Mayor Pro Tem Lois Fruhwirth December 8, 2026](https://prescott-az.gov/in-case-you-missed-it-with-mayor-pro-tem-lois-fruhwirth-december-8-2026/) (City of Prescott)\n- [December 8, 2026 City Council Meeting Announcements – Links and Information](https://prescott-az.gov/november-3-2026-city-council-meeting-announcements-links-and-information/) (City of Prescott)\n- [Community Update with Mayor Cathey Rusing December 4, 2026](https://prescott-az.gov/community-update-with-mayor-cathey-rusing-december-8-2026/) (City of Prescott)\n- [PRESCOTT FLOODING & EMERGENCY INFORMATION](https://prescott-az.gov/prescott-flooding-emergency-information/) (City of Prescott)\n\n## This week\n- **Mon Jan 4** [Curbside Christmas Tree Collection](https://prescott-az.gov/curbside-christmas-tree-collection-january-4-7-2027/) · Curbside, city solid waste customers\n\nKnow of an event or a business we are missing? Submit it on the site and it will show up in the next issue."
+  "markdown": "Good morning, Prescott. Here is what is happening for Saturday, December 12.\n\n**Weather.** Tonight: 19°F, Clear.\n\n## In the news\n- [CDBG Training](https://prescott-az.gov/cdbg-training/) (City of Prescott)\n- [In Case You Missed It with Mayor Pro Tem Lois Fruhwirth December 8, 2026](https://prescott-az.gov/in-case-you-missed-it-with-mayor-pro-tem-lois-fruhwirth-december-8-2026/) (City of Prescott)\n- [December 8, 2026 City Council Meeting Announcements – Links and Information](https://prescott-az.gov/november-3-2026-city-council-meeting-announcements-links-and-information/) (City of Prescott)\n- [Community Update with Mayor Cathey Rusing December 4, 2026](https://prescott-az.gov/community-update-with-mayor-cathey-rusing-december-8-2026/) (City of Prescott)\n- [PRESCOTT FLOODING & EMERGENCY INFORMATION](https://prescott-az.gov/prescott-flooding-emergency-information/) (City of Prescott)\n\n## This week\n- **Sun Dec 13** [CoffeeHouse Concert: Eric Ramsey](https://prescottpl.librarycalendar.com/event/coffeehouse-concert-1701) · 2:00 PM – 3:30 PM · 215 E Goodwin St, Prescott, AZ, 86303, US\n- **Tue Dec 15** [Book-A-Librarian: Tech Help](https://prescottpl.librarycalendar.com/event/copy-book-librarian-tech-help-9175) · 10:00 AM – 10:30 AM · 215 E Goodwin St, Prescott, AZ, 86303, US\n- **Tue Dec 15** [Game & Gab](https://prescottpl.librarycalendar.com/event/copy-game-gab-13899) · 2:00 PM – 3:30 PM · 215 E Goodwin St, Prescott, AZ, 86303, US\n- **Tue Dec 15** [Teen Advisory Group (TAG)](https://prescottpl.librarycalendar.com/event/teen-advisory-group-tag-9718) · 4:00 PM – 5:00 PM · 215 E Goodwin St, Prescott, AZ, 86303, US\n- **Tue Dec 15** [Healingstrong.org](https://prescottpl.librarycalendar.com/event/healingstrongorg-13177) · 5:30 PM – 7:30 PM · 215 E Goodwin St, Prescott, AZ, 86303, US\n- **Wed Dec 16** [A Common Endeavor](https://prescottpl.librarycalendar.com/event/common-endeavor-13184) · 9:45 AM – 11:30 AM · 215 E Goodwin St, Prescott, AZ, 86303, US\n- **Wed Dec 16** [Baby and Me Storytime](https://prescottpl.librarycalendar.com/event/baby-and-me-storytime-11753) · 10:00 AM – 10:30 AM · 215 E Goodwin St, Prescott, AZ, 86303, US\n- **Wed Dec 16** [Librarian In Charge Handbook](https://prescottpl.librarycalendar.com/event/librarian-charge-handbook-12854) · 10:00 AM – 11:00 AM · 215 E Goodwin St, Prescott, AZ, 86303, US\n\nKnow of an event or a business we are missing? Submit it on the site and it will show up in the next issue."
  }
 ]
