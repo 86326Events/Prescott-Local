@@ -1,0 +1,95 @@
+{
+ "name": "Prescott Local",
+ "city": "Prescott, Arizona",
+ "tagline": "Everything happening in Prescott, delivered each morning.",
+ "github_repo": "86326Events/prescott-local",
+ "buttondown_username": "",
+ "city_links": [
+  {
+   "label": "Pay a utility bill",
+   "url": "https://prescott-az.gov/utility-billing/pay-your-bill/"
+  },
+  {
+   "label": "Council meetings & agendas",
+   "url": "https://prescottaz.portal.civicclerk.com/"
+  },
+  {
+   "label": "City jobs",
+   "url": "https://prescott-az.gov/human-resources/hr-careers/"
+  },
+  {
+   "label": "Report an issue",
+   "url": "https://prescott-az.gov/residents/report-an-issue/"
+  },
+  {
+   "label": "Emergency alerts (Genasys Protect)",
+   "url": "https://www.genasysprotect.com/en?lat=34.5394&lng=-112.4028&z=11"
+  },
+  {
+   "label": "Smart911 registration",
+   "url": "https://www.smart911.com/smart911/ref/reg.action?pa=prcaaz"
+  },
+  {
+   "label": "Recreation areas",
+   "url": "https://www.prescott-az.gov/recreation-events/recreation-areas/"
+  },
+  {
+   "label": "Election information",
+   "url": "https://prescott-az.gov/prescott-city-clerk/elections/"
+  },
+  {
+   "label": "Get city notifications",
+   "url": "https://prescott-az.gov/notifications/"
+  },
+  {
+   "label": "Visitor information (Experience Prescott)",
+   "url": "https://www.experienceprescott.com/things-to-do/"
+  }
+ ],
+ "categories": [
+  {
+   "id": "attractions",
+   "label": "Visit & explore"
+  },
+  {
+   "id": "restaurants",
+   "label": "Eat & drink"
+  },
+  {
+   "id": "parks",
+   "label": "Parks"
+  },
+  {
+   "id": "entertainment",
+   "label": "Entertainment"
+  },
+  {
+   "id": "shopping",
+   "label": "Shopping"
+  },
+  {
+   "id": "services",
+   "label": "Services"
+  },
+  {
+   "id": "health",
+   "label": "Health"
+  },
+  {
+   "id": "schools",
+   "label": "Schools"
+  },
+  {
+   "id": "churches",
+   "label": "Churches"
+  },
+  {
+   "id": "gyms",
+   "label": "Fitness & rec"
+  },
+  {
+   "id": "lodging",
+   "label": "Lodging"
+  }
+ ]
+}
