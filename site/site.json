@@ -44,6 +44,22 @@
   {
    "label": "Visitor information (Experience Prescott)",
    "url": "https://www.experienceprescott.com/things-to-do/"
+  },
+  {
+   "label": "Prescott Valley: pay a utility bill",
+   "url": "https://billpay.onlinebiller.com"
+  },
+  {
+   "label": "Prescott Valley: council meetings",
+   "url": "https://www.prescottvalley-az.gov/government/town_council/meeting_agendas_minutes.php"
+  },
+  {
+   "label": "Prescott Valley: report an issue",
+   "url": "https://www.prescottvalley-az.gov/services/requests.php"
+  },
+  {
+   "label": "Prescott Valley: jobs",
+   "url": "https://www.governmentjobs.com/careers/prescottvalleyaz"
   }
  ],
  "categories": [

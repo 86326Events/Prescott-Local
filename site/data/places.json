@@ -4087,6 +4087,19 @@
   "source": "Curated"
  },
  {
+  "id": "cur-pv-town-hall",
+  "name": "Prescott Valley Town Hall",
+  "category": "services",
+  "address": "7501 E Skoog Blvd, Prescott Valley, AZ 86314",
+  "phone": "928-759-3000",
+  "website": "https://www.prescottvalley-az.gov/",
+  "hours": "Mon to Fri 8 AM to 5 PM",
+  "description": "Town of Prescott Valley offices: utilities, council meetings, service requests, parks and recreation.",
+  "lat": null,
+  "lon": null,
+  "source": "Curated"
+ },
+ {
   "id": "08135e5ff0",
   "name": "Quiktouch",
   "category": "services",

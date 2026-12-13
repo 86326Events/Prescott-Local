@@ -24,6 +24,16 @@
    "link": "https://prescott-az.gov/news-and-updates/"
   },
   {
+   "name": "Town of Prescott Valley",
+   "type": "html",
+   "url": "https://www.prescottvalley-az.gov/newslist.php",
+   "link_pattern": "news_detail_",
+   "min_title_chars": 12,
+   "max_items": 20,
+   "category": "city",
+   "link": "https://www.prescottvalley-az.gov/newslist.php"
+  },
+  {
    "name": "Daily Courier",
    "type": "rss",
    "url": "https://www.dcourier.com/search/?f=rss&t=article&c=news&l=25&s=start_time&sd=desc",
