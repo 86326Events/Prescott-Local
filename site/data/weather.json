@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T23:45-07:00",
+ "updated": "2026-12-12T23:48-07:00",
  "periods": [
   {
    "name": "Tonight",
@@ -62,7 +62,7 @@
    "temp": 56,
    "unit": "F",
    "short": "Sunny",
-   "wind": "N 1 to 5 mph",
+   "wind": "N 5 mph",
    "isDaytime": true
   }
  ]
