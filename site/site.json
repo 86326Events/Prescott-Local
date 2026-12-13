@@ -72,6 +72,10 @@
    "label": "Services"
   },
   {
+   "id": "insurance",
+   "label": "Insurance"
+  },
+  {
    "id": "health",
    "label": "Health"
   },

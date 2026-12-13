@@ -133,5 +133,18 @@
   "lat": null,
   "lon": null,
   "source": "Curated"
+ },
+ {
+  "id": "cur-geico-creuz",
+  "name": "Brian Creuz - GEICO Insurance Agent",
+  "category": "insurance",
+  "address": "Prescott, AZ",
+  "phone": "",
+  "website": "https://share.google/5N0BsWFvroTrovHnN",
+  "hours": "",
+  "description": "Local GEICO insurance agent in Prescott. Open the link for the office's Google listing, with the address, phone number and hours.",
+  "lat": null,
+  "lon": null,
+  "source": "Curated"
  }
 ]
