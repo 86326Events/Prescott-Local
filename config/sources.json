@@ -94,18 +94,6 @@
    "type": "ics",
    "url": "https://prescottpl.librarycalendar.com/events/feed/ical",
    "link": "https://prescottpl.librarycalendar.com/"
-  },
-  {
-   "name": "Town of Prescott Valley",
-   "type": "ics",
-   "url": "https://www.prescottvalley-az.gov/common/modules/iCalendar/iCalendar.aspx?catID=39,26,35,14,32,41,27,43,44,37,46,22,34,24&feed=calendar",
-   "link": "https://www.prescottvalley-az.gov/calendar.aspx?CID=39,26,35,14,32,41,27,43,44,37,46,22,34,24"
-  },
-  {
-   "name": "Town of Prescott Valley",
-   "type": "civicplus_rss",
-   "url": "https://www.prescottvalley-az.gov/RSSFeed.aspx?ModID=58&CID=All-calendar.xml",
-   "link": "https://www.prescottvalley-az.gov/calendar.aspx?CID=39,26,35,14,32,41,27,43,44,37,46,22,34,24"
   }
  ],
  "places": {
