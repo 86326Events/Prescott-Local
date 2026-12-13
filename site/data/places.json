@@ -837,19 +837,6 @@
   "source": "OpenStreetMap"
  },
  {
-  "id": "cur-geico-creuz",
-  "name": "Brian Creuz - GEICO Insurance Agent",
-  "category": "insurance",
-  "address": "1046 Willow Creek Rd Ste 119, Prescott, AZ 86301",
-  "phone": "928-227-9850",
-  "website": "https://share.google/5N0BsWFvroTrovHnN",
-  "hours": "",
-  "description": "Local GEICO insurance agent in Prescott. Open the link for the office's Google listing, with current hours and directions.",
-  "lat": null,
-  "lon": null,
-  "source": "Curated"
- },
- {
   "id": "2dc9ee610f",
   "name": "Alto Pit OHV Day Use/Campground",
   "category": "lodging",
