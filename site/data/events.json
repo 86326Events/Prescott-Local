@@ -2112,6 +2112,18 @@
   "description": "Book signing with Tim Parker."
  },
  {
+  "id": "62447178b5",
+  "title": "Prescott Book Readers",
+  "date": "2027-02-20",
+  "end_date": null,
+  "time": "3:30 PM – 4:30 PM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/prescott-book-readers-14690",
+  "source": "Prescott Public Library",
+  "category": "Library",
+  "description": "Join us for a book club discussion - book TBD"
+ },
+ {
   "id": "d3608ca0ef",
   "title": "CrafTea Time: DIY Bath Salts and Tub Tea",
   "date": "2027-02-21",
