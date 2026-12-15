@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-15T01:20-07:00",
+ "updated": "2026-12-15T03:59-07:00",
  "periods": [
   {
    "name": "Overnight",
    "temp": 25,
    "unit": "F",
    "short": "Clear",
-   "wind": "NW 5 mph",
+   "wind": "W 5 mph",
    "isDaytime": false
   },
   {
