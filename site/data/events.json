@@ -1,17 +1,5 @@
 [
  {
-  "id": "ced549ce4b",
-  "title": "Game & Gab",
-  "date": "2026-12-15",
-  "end_date": null,
-  "time": "2:00 PM – 3:30 PM",
-  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
-  "url": "https://prescottpl.librarycalendar.com/event/copy-game-gab-13899",
-  "source": "Prescott Public Library",
-  "category": "Government",
-  "description": "Looking for a relaxed and enjoyable way to spend the afternoon? Game-n-Gab offers a friendly space to play a variety of board games, card games, party games, and puzzles—all while engaging in great…"
- },
- {
   "id": "54b9e7e7a0",
   "title": "Teen Advisory Group (TAG)",
   "date": "2026-12-15",
@@ -528,6 +516,18 @@
   "description": "Club meeting"
  },
  {
+  "id": "29b59a035e",
+  "title": "Book-A-Librarian: Tech Help",
+  "date": "2027-01-05",
+  "end_date": null,
+  "time": "10:00 AM – 10:30 AM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/copy-book-librarian-tech-help-14703",
+  "source": "Prescott Public Library",
+  "category": "Community",
+  "description": "The Book-a-Librarian service provides a 30 minute session of one-to-one personalized technology assistance with a librarian. Librarians can help with tasks like searching the internet, using basic…"
+ },
+ {
   "id": "f64ee2680a",
   "title": "Bookin' It",
   "date": "2027-01-05",
@@ -610,6 +610,18 @@
   "source": "Prescott Public Library",
   "category": "Recreation",
   "description": "George is excited to explore the first-class storage cabin when the ship is rocked by a collision with an iceberg in I Survived the Sinking of the Titanic, 1912 by Lauren Tarshis. For children…"
+ },
+ {
+  "id": "7f1e49ec0e",
+  "title": "Men's Support Circle",
+  "date": "2027-01-06",
+  "end_date": null,
+  "time": "5:30 PM – 7:00 PM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/mens-support-circle-14744",
+  "source": "Prescott Public Library",
+  "category": "Government",
+  "description": "Men's Support Circle meeting"
  },
  {
   "id": "5eae95bf5b",
@@ -900,6 +912,30 @@
   "description": "New day and time, same great Storytime! Toddler Storytime will last about 25 minutes, but you are invited to stay and play and connect with other families."
  },
  {
+  "id": "e46575ed9d",
+  "title": "Pop and Paint for Kids",
+  "date": "2027-01-13",
+  "end_date": null,
+  "time": "4:00 PM – 5:00 PM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/pop-and-paint-kids-14638",
+  "source": "Prescott Public Library",
+  "category": "Community",
+  "description": "Unleash your inner artist at our Pop and Paint for Kids program! This month create a crisp winter landscape. For kids, ages 9-12. Space is limited and registration is required. Register online, at…"
+ },
+ {
+  "id": "dfc887c5e5",
+  "title": "Men's Support Circle",
+  "date": "2027-01-13",
+  "end_date": null,
+  "time": "5:30 PM – 7:00 PM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/mens-support-circle-14745",
+  "source": "Prescott Public Library",
+  "category": "Government",
+  "description": "Men's Support Circle meeting"
+ },
+ {
   "id": "71b4cfff59",
   "title": "CrafTea Time: Gem/Bead Picture Frames",
   "date": "2027-01-13",
@@ -922,6 +958,18 @@
   "source": "Prescott Public Library",
   "category": "Community",
   "description": ""
+ },
+ {
+  "id": "f365cb84c9",
+  "title": "Book-A-Librarian: Tech Help",
+  "date": "2027-01-14",
+  "end_date": null,
+  "time": "10:00 AM – 10:30 AM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/book-librarian-tech-help-14723",
+  "source": "Prescott Public Library",
+  "category": "Community",
+  "description": "The Book-a-Librarian service provides a 30 minute session of one-to-one personalized technology assistance with a librarian. Librarians can help with tasks like searching the internet, using basic…"
  },
  {
   "id": "f12cddd2d1",
@@ -1128,6 +1176,18 @@
   "description": ""
  },
  {
+  "id": "e0fbe80706",
+  "title": "Book-A-Librarian: Tech Help",
+  "date": "2027-01-19",
+  "end_date": null,
+  "time": "10:00 AM – 10:30 AM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/copy-book-librarian-tech-help-14704",
+  "source": "Prescott Public Library",
+  "category": "Community",
+  "description": "The Book-a-Librarian service provides a 30 minute session of one-to-one personalized technology assistance with a librarian. Librarians can help with tasks like searching the internet, using basic…"
+ },
+ {
   "id": "c6323bf131",
   "title": "Game & Gab",
   "date": "2027-01-19",
@@ -1198,6 +1258,18 @@
   "source": "Prescott Public Library",
   "category": "Library",
   "description": "New day and time, same great Storytime! Toddler Storytime will last about 25 minutes, but you are invited to stay and play and connect with other families."
+ },
+ {
+  "id": "53f654b1ab",
+  "title": "Men's Support Circle",
+  "date": "2027-01-20",
+  "end_date": null,
+  "time": "5:30 PM – 7:00 PM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/mens-support-circle-14746",
+  "source": "Prescott Public Library",
+  "category": "Government",
+  "description": "Men's Support Circle meeting"
  },
  {
   "id": "b3752289d8",
@@ -1428,6 +1500,18 @@
   "description": "Opportunity to learn about local scholarships for educational assistance"
  },
  {
+  "id": "57f466a354",
+  "title": "Men's Support Circle",
+  "date": "2027-01-27",
+  "end_date": null,
+  "time": "5:30 PM – 7:00 PM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/mens-support-circle-14747",
+  "source": "Prescott Public Library",
+  "category": "Government",
+  "description": "Men's Support Circle meeting"
+ },
+ {
   "id": "281b143bb2",
   "title": "Community Assistance: Helping Families in Need",
   "date": "2027-01-28",
@@ -1438,6 +1522,18 @@
   "source": "Prescott Public Library",
   "category": "Community",
   "description": ""
+ },
+ {
+  "id": "8ea99f75f3",
+  "title": "Book-A-Librarian: Tech Help",
+  "date": "2027-01-28",
+  "end_date": null,
+  "time": "10:00 AM – 10:30 AM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/book-librarian-tech-help-14724",
+  "source": "Prescott Public Library",
+  "category": "Community",
+  "description": "The Book-a-Librarian service provides a 30 minute session of one-to-one personalized technology assistance with a librarian. Librarians can help with tasks like searching the internet, using basic…"
  },
  {
   "id": "1728b5fc86",
@@ -1548,6 +1644,18 @@
   "description": "Club meeting"
  },
  {
+  "id": "06b6fd5476",
+  "title": "Book-A-Librarian: Tech Help",
+  "date": "2027-02-02",
+  "end_date": null,
+  "time": "10:00 AM – 10:30 AM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/copy-book-librarian-tech-help-14705",
+  "source": "Prescott Public Library",
+  "category": "Community",
+  "description": "The Book-a-Librarian service provides a 30 minute session of one-to-one personalized technology assistance with a librarian. Librarians can help with tasks like searching the internet, using basic…"
+ },
+ {
   "id": "603f606cff",
   "title": "Bookin' It",
   "date": "2027-02-02",
@@ -1630,6 +1738,18 @@
   "source": "Prescott Public Library",
   "category": "Recreation",
   "description": "Jo pretends a dog with a basket, grocery list, and money who shops for his family is her dog in Pawcasso by Remy Lai. For children, grades 3-4. Register online, at the Youth Desk, or call…"
+ },
+ {
+  "id": "84b79c18bd",
+  "title": "Men's Support Circle",
+  "date": "2027-02-03",
+  "end_date": null,
+  "time": "5:30 PM – 7:00 PM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/mens-support-circle-14748",
+  "source": "Prescott Public Library",
+  "category": "Government",
+  "description": "Men's Support Circle meeting"
  },
  {
   "id": "8615f8ffd1",
@@ -1812,6 +1932,18 @@
   "description": "Elevated Spiritual Conversation"
  },
  {
+  "id": "d9c6f61514",
+  "title": "Men's Support Circle",
+  "date": "2027-02-10",
+  "end_date": null,
+  "time": "5:30 PM – 7:00 PM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/mens-support-circle-14749",
+  "source": "Prescott Public Library",
+  "category": "Government",
+  "description": "Men's Support Circle meeting"
+ },
+ {
   "id": "eccebe294f",
   "title": "CrafTea Time: DIY Bath Salts and Tub Tea",
   "date": "2027-02-10",
@@ -1822,6 +1954,18 @@
   "source": "Prescott Public Library",
   "category": "Library",
   "description": "Come sip tea and make crafts in this in-person craft program for adults. This month, we will make DIY bath salts and tub tea. This craft is designed for all skill levels and is led by instructor…"
+ },
+ {
+  "id": "84709b281c",
+  "title": "Book-A-Librarian: Tech Help",
+  "date": "2027-02-11",
+  "end_date": null,
+  "time": "10:00 AM – 10:30 AM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/book-librarian-tech-help-14725",
+  "source": "Prescott Public Library",
+  "category": "Community",
+  "description": "The Book-a-Librarian service provides a 30 minute session of one-to-one personalized technology assistance with a librarian. Librarians can help with tasks like searching the internet, using basic…"
  },
  {
   "id": "73942286ee",
@@ -1956,6 +2100,18 @@
   "description": ""
  },
  {
+  "id": "e58982c265",
+  "title": "Book-A-Librarian: Tech Help",
+  "date": "2027-02-16",
+  "end_date": null,
+  "time": "10:00 AM – 10:30 AM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/copy-book-librarian-tech-help-14706",
+  "source": "Prescott Public Library",
+  "category": "Community",
+  "description": "The Book-a-Librarian service provides a 30 minute session of one-to-one personalized technology assistance with a librarian. Librarians can help with tasks like searching the internet, using basic…"
+ },
+ {
   "id": "060b3eb374",
   "title": "HealingStrong.org",
   "date": "2027-02-16",
@@ -2002,6 +2158,18 @@
   "source": "Prescott Public Library",
   "category": "Library",
   "description": "New day and time, same great Storytime! Toddler Storytime will last about 25 minutes, but you are invited to stay and play and connect with other families."
+ },
+ {
+  "id": "fce7807686",
+  "title": "Men's Support Circle",
+  "date": "2027-02-17",
+  "end_date": null,
+  "time": "5:30 PM – 7:00 PM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/mens-support-circle-14750",
+  "source": "Prescott Public Library",
+  "category": "Government",
+  "description": "Men's Support Circle meeting"
  },
  {
   "id": "478c7a8f91",
@@ -2184,6 +2352,30 @@
   "description": "New day and time, same great Storytime! Toddler Storytime will last about 25 minutes, but you are invited to stay and play and connect with other families."
  },
  {
+  "id": "e2e894ba42",
+  "title": "Men's Support Circle",
+  "date": "2027-02-24",
+  "end_date": null,
+  "time": "5:30 PM – 7:00 PM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/mens-support-circle-14751",
+  "source": "Prescott Public Library",
+  "category": "Government",
+  "description": "Men's Support Circle meeting"
+ },
+ {
+  "id": "5b4989a5f8",
+  "title": "Book-A-Librarian: Tech Help",
+  "date": "2027-02-25",
+  "end_date": null,
+  "time": "10:00 AM – 10:30 AM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/book-librarian-tech-help-14726",
+  "source": "Prescott Public Library",
+  "category": "Community",
+  "description": "The Book-a-Librarian service provides a 30 minute session of one-to-one personalized technology assistance with a librarian. Librarians can help with tasks like searching the internet, using basic…"
+ },
+ {
   "id": "024e0539aa",
   "title": "Preschool Storytime",
   "date": "2027-02-25",
@@ -2280,6 +2472,18 @@
   "description": "Club meeting"
  },
  {
+  "id": "cf537ccfe3",
+  "title": "Book-A-Librarian: Tech Help",
+  "date": "2027-03-02",
+  "end_date": null,
+  "time": "10:00 AM – 10:30 AM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/copy-book-librarian-tech-help-14707",
+  "source": "Prescott Public Library",
+  "category": "Community",
+  "description": "The Book-a-Librarian service provides a 30 minute session of one-to-one personalized technology assistance with a librarian. Librarians can help with tasks like searching the internet, using basic…"
+ },
+ {
   "id": "a181c84728",
   "title": "Tuesday Trivia Nights: Bookish Trivia",
   "date": "2027-03-02",
@@ -2326,6 +2530,18 @@
   "source": "Prescott Public Library",
   "category": "Community",
   "description": "Teaching Peg Knitting"
+ },
+ {
+  "id": "32199b64fc",
+  "title": "Men's Support Circle",
+  "date": "2027-03-03",
+  "end_date": null,
+  "time": "5:30 PM – 7:00 PM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/mens-support-circle-14752",
+  "source": "Prescott Public Library",
+  "category": "Government",
+  "description": "Men's Support Circle meeting"
  },
  {
   "id": "e80713e0b6",
@@ -2448,6 +2664,18 @@
   "description": "Kin (2026) by Tayari Jones"
  },
  {
+  "id": "30379516e7",
+  "title": "Men's Support Circle",
+  "date": "2027-03-10",
+  "end_date": null,
+  "time": "5:30 PM – 7:00 PM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/mens-support-circle-14753",
+  "source": "Prescott Public Library",
+  "category": "Government",
+  "description": "Men's Support Circle meeting"
+ },
+ {
   "id": "a273cbdde7",
   "title": "CrafTea Time: Oil pastel moth/butterfly",
   "date": "2027-03-10",
@@ -2458,6 +2686,18 @@
   "source": "Prescott Public Library",
   "category": "Library",
   "description": "Come sip tea and make crafts in this in-person craft program for adults. This month, we will create moths or butterflies with pastel oils. This craft is designed for all skill levels and is led by…"
+ },
+ {
+  "id": "b455c241e5",
+  "title": "Book-A-Librarian: Tech Help",
+  "date": "2027-03-11",
+  "end_date": null,
+  "time": "10:00 AM – 10:30 AM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/book-librarian-tech-help-14727",
+  "source": "Prescott Public Library",
+  "category": "Community",
+  "description": "The Book-a-Librarian service provides a 30 minute session of one-to-one personalized technology assistance with a librarian. Librarians can help with tasks like searching the internet, using basic…"
  },
  {
   "id": "ac5767dae2",
@@ -2544,6 +2784,18 @@
   "description": "Drop-in to the weekly Casual Chess program, where adult and teen players of all levels are welcome. Whether you’re brand new to the game, a casual player, or an advanced competitor, Casual Chess…"
  },
  {
+  "id": "d9ba773247",
+  "title": "Book-A-Librarian: Tech Help",
+  "date": "2027-03-16",
+  "end_date": null,
+  "time": "10:00 AM – 10:30 AM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/copy-book-librarian-tech-help-14708",
+  "source": "Prescott Public Library",
+  "category": "Community",
+  "description": "The Book-a-Librarian service provides a 30 minute session of one-to-one personalized technology assistance with a librarian. Librarians can help with tasks like searching the internet, using basic…"
+ },
+ {
   "id": "e580d90cec",
   "title": "HealingStrong.org",
   "date": "2027-03-16",
@@ -2590,6 +2842,18 @@
   "source": "Prescott Public Library",
   "category": "Library",
   "description": "New day and time, same great Storytime! Toddler Storytime will last about 25 minutes, but you are invited to stay and play and connect with other families."
+ },
+ {
+  "id": "dc042aeabe",
+  "title": "Men's Support Circle",
+  "date": "2027-03-17",
+  "end_date": null,
+  "time": "5:30 PM – 7:00 PM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/mens-support-circle-14754",
+  "source": "Prescott Public Library",
+  "category": "Government",
+  "description": "Men's Support Circle meeting"
  },
  {
   "id": "a2fc58bc82",
@@ -2724,6 +2988,30 @@
   "description": "New day and time, same great Storytime! Toddler Storytime will last about 25 minutes, but you are invited to stay and play and connect with other families."
  },
  {
+  "id": "8dce54c37c",
+  "title": "Men's Support Circle",
+  "date": "2027-03-24",
+  "end_date": null,
+  "time": "5:30 PM – 7:00 PM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/mens-support-circle-14755",
+  "source": "Prescott Public Library",
+  "category": "Government",
+  "description": "Men's Support Circle meeting"
+ },
+ {
+  "id": "006b770da5",
+  "title": "Book-A-Librarian: Tech Help",
+  "date": "2027-03-25",
+  "end_date": null,
+  "time": "10:00 AM – 10:30 AM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/book-librarian-tech-help-14728",
+  "source": "Prescott Public Library",
+  "category": "Community",
+  "description": "The Book-a-Librarian service provides a 30 minute session of one-to-one personalized technology assistance with a librarian. Librarians can help with tasks like searching the internet, using basic…"
+ },
+ {
   "id": "fc4ff92ef9",
   "title": "Preschool Storytime",
   "date": "2027-03-25",
@@ -2818,6 +3106,18 @@
   "source": "Prescott Public Library",
   "category": "Library",
   "description": "New day and time, same great Storytime! Toddler Storytime will last about 25 minutes, but you are invited to stay and play and connect with other families."
+ },
+ {
+  "id": "e8688bce5e",
+  "title": "Men's Support Circle",
+  "date": "2027-03-31",
+  "end_date": null,
+  "time": "5:30 PM – 7:00 PM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/mens-support-circle-14756",
+  "source": "Prescott Public Library",
+  "category": "Government",
+  "description": "Men's Support Circle meeting"
  },
  {
   "id": "15d07568ab",
@@ -2940,6 +3240,18 @@
   "description": ""
  },
  {
+  "id": "454f5325e8",
+  "title": "Book-A-Librarian: Tech Help",
+  "date": "2027-04-06",
+  "end_date": null,
+  "time": "10:00 AM – 10:30 AM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/copy-book-librarian-tech-help-14709",
+  "source": "Prescott Public Library",
+  "category": "Community",
+  "description": "The Book-a-Librarian service provides a 30 minute session of one-to-one personalized technology assistance with a librarian. Librarians can help with tasks like searching the internet, using basic…"
+ },
+ {
   "id": "04a53e8c88",
   "title": "Tuesday Trivia Nights",
   "date": "2027-04-06",
@@ -2988,6 +3300,18 @@
   "description": "Spanish Conversation Group"
  },
  {
+  "id": "1ccb9bebaf",
+  "title": "Men's Support Circle",
+  "date": "2027-04-07",
+  "end_date": null,
+  "time": "5:30 PM – 7:00 PM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/mens-support-circle-14757",
+  "source": "Prescott Public Library",
+  "category": "Government",
+  "description": "Men's Support Circle meeting"
+ },
+ {
   "id": "0fe8a2cedd",
   "title": "Star Talks:",
   "date": "2027-04-07",
@@ -2998,6 +3322,18 @@
   "source": "Prescott Public Library",
   "category": "Library",
   "description": "Star Talks are held in partnership with ​Prescott Astronomy Club and presented with funding from Friends of the Prescott Public Library."
+ },
+ {
+  "id": "af3d01b142",
+  "title": "Book-A-Librarian: Tech Help",
+  "date": "2027-04-08",
+  "end_date": null,
+  "time": "10:00 AM – 10:30 AM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/book-librarian-tech-help-14729",
+  "source": "Prescott Public Library",
+  "category": "Community",
+  "description": "The Book-a-Librarian service provides a 30 minute session of one-to-one personalized technology assistance with a librarian. Librarians can help with tasks like searching the internet, using basic…"
  },
  {
   "id": "f7381c143e",
@@ -3132,6 +3468,18 @@
   "description": "New day and time, same great Storytime!"
  },
  {
+  "id": "97cff35339",
+  "title": "Men's Support Circle",
+  "date": "2027-04-14",
+  "end_date": null,
+  "time": "5:30 PM – 7:00 PM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/mens-support-circle-14758",
+  "source": "Prescott Public Library",
+  "category": "Government",
+  "description": "Men's Support Circle meeting"
+ },
+ {
   "id": "abfaa77eb6",
   "title": "CrafTea Time: Yarn Art",
   "date": "2027-04-14",
@@ -3192,6 +3540,18 @@
   "description": "Drop-in to the weekly Casual Chess program, where adult and teen players of all levels are welcome. Whether you’re brand new to the game, a casual player, or an advanced competitor, Casual Chess…"
  },
  {
+  "id": "42668df1e4",
+  "title": "Book-A-Librarian: Tech Help",
+  "date": "2027-04-20",
+  "end_date": null,
+  "time": "10:00 AM – 10:30 AM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/copy-book-librarian-tech-help-14710",
+  "source": "Prescott Public Library",
+  "category": "Community",
+  "description": "The Book-a-Librarian service provides a 30 minute session of one-to-one personalized technology assistance with a librarian. Librarians can help with tasks like searching the internet, using basic…"
+ },
+ {
   "id": "79c2b8f86f",
   "title": "Baby and Me Storytime",
   "date": "2027-04-21",
@@ -3226,6 +3586,18 @@
   "source": "Prescott Public Library",
   "category": "Library",
   "description": "New day and time, same great Storytime! Toddler Storytime will last about 25 minutes, but you are invited to stay and play and connect with other families."
+ },
+ {
+  "id": "e74792f82c",
+  "title": "Book-A-Librarian: Tech Help",
+  "date": "2027-04-22",
+  "end_date": null,
+  "time": "10:00 AM – 10:30 AM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/book-librarian-tech-help-14730",
+  "source": "Prescott Public Library",
+  "category": "Community",
+  "description": "The Book-a-Librarian service provides a 30 minute session of one-to-one personalized technology assistance with a librarian. Librarians can help with tasks like searching the internet, using basic…"
  },
  {
   "id": "b0e096a014",
@@ -3372,6 +3744,18 @@
   "description": "[RESCHEDULED FROM 4/11/27] Coffeehouse Concerts showcases local and regional talent with an emphasis on original music. The series features a variety of acoustic, contemporary, and traditional styles…"
  },
  {
+  "id": "bb5b2aa383",
+  "title": "Book-A-Librarian: Tech Help",
+  "date": "2027-05-04",
+  "end_date": null,
+  "time": "10:00 AM – 10:30 AM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/copy-book-librarian-tech-help-14711",
+  "source": "Prescott Public Library",
+  "category": "Community",
+  "description": "The Book-a-Librarian service provides a 30 minute session of one-to-one personalized technology assistance with a librarian. Librarians can help with tasks like searching the internet, using basic…"
+ },
+ {
   "id": "f899d5aa32",
   "title": "Tuesday Trivia Nights: Bookish Trivia",
   "date": "2027-05-04",
@@ -3492,6 +3876,18 @@
   "description": "Come sip tea and make crafts in this in-person craft program for adults. This month, we will celebrate Spring by painting flowerpots. This craft is designed for all skill levels and is led by…"
  },
  {
+  "id": "7d131ffc67",
+  "title": "Book-A-Librarian: Tech Help",
+  "date": "2027-05-13",
+  "end_date": null,
+  "time": "10:00 AM – 10:30 AM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/book-librarian-tech-help-14731",
+  "source": "Prescott Public Library",
+  "category": "Community",
+  "description": "The Book-a-Librarian service provides a 30 minute session of one-to-one personalized technology assistance with a librarian. Librarians can help with tasks like searching the internet, using basic…"
+ },
+ {
   "id": "9f0ffb4f98",
   "title": "Preschool Storytime",
   "date": "2027-05-13",
@@ -3550,6 +3946,18 @@
   "source": "Prescott Public Library",
   "category": "Library",
   "description": "Come sip tea and make crafts in this in-person craft program for adults. This month, we will celebrate Spring by painting flowerpots. This craft is designed for all skill levels and is led by…"
+ },
+ {
+  "id": "b71b2ff553",
+  "title": "Book-A-Librarian: Tech Help",
+  "date": "2027-05-18",
+  "end_date": null,
+  "time": "10:00 AM – 10:30 AM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/copy-book-librarian-tech-help-14712",
+  "source": "Prescott Public Library",
+  "category": "Community",
+  "description": "The Book-a-Librarian service provides a 30 minute session of one-to-one personalized technology assistance with a librarian. Librarians can help with tasks like searching the internet, using basic…"
  },
  {
   "id": "60fc679d00",
@@ -3646,6 +4054,18 @@
   "source": "Prescott Public Library",
   "category": "Library",
   "description": "New day and time, same great Storytime! Toddler Storytime will last about 25 minutes, but you are invited to stay and play and connect with other families."
+ },
+ {
+  "id": "7157e10fa0",
+  "title": "Book-A-Librarian: Tech Help",
+  "date": "2027-05-27",
+  "end_date": null,
+  "time": "10:00 AM – 10:30 AM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/book-librarian-tech-help-14732",
+  "source": "Prescott Public Library",
+  "category": "Community",
+  "description": "The Book-a-Librarian service provides a 30 minute session of one-to-one personalized technology assistance with a librarian. Librarians can help with tasks like searching the internet, using basic…"
  },
  {
   "id": "d1a4cb6bd7",
