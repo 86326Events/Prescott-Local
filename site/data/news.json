@@ -1,5 +1,86 @@
 [
  {
+  "id": "6d7df778aa",
+  "title": "Chino Valley City Council changes and business",
+  "url": "https://www.dcourier.com/news/chino-valley-city-council-changes-and-business/article_fd917d97-a7c7-42c5-9a51-bc3ce752a49a.html",
+  "source": "Daily Courier",
+  "category": "local",
+  "published": "2026-12-16T00:00-07:00",
+  "summary": "Chino Valley Mayor Tom Armstrong was sworn into office along with Councilmembers Dwight Savage, Cole Swearingen and John Stankewicz during the Dec. 8 council meeting at Town Hall."
+ },
+ {
+  "id": "b78629d525",
+  "title": "December to Remember: Building a Hometown Christmas Tradition",
+  "url": "https://www.dcourier.com/news/december-to-remember-building-a-hometown-christmas-tradition/article_bf23c149-8a91-4b39-8610-abbc7808d594.html",
+  "source": "Daily Courier",
+  "category": "local",
+  "published": "2026-12-16T00:00-07:00",
+  "summary": "On the evening of Dec. 4, Christmas lights made their way down Road 1 West from Heritage Middle School to Road 3 North as families bundled up along the parade route for Chino Valley’s annual December to Remember…"
+ },
+ {
+  "id": "90af68ebb5",
+  "title": "Chino Valley Councilmember Sherri Phillips retires",
+  "url": "https://www.dcourier.com/news/chino-valley-councilmember-sherri-phillips-retires/article_0e50eb6a-44de-4934-aa0d-3a01f02c083c.html",
+  "source": "Daily Courier",
+  "category": "local",
+  "published": "2026-12-16T00:00-07:00",
+  "summary": "Sherri Phillips originally ran for the Chino Valley Town Council with a clear mission: to learn how the town operates. Having accomplished that goal, she chose not to seek reelection, making the Dec. 8 meeting her final…"
+ },
+ {
+  "id": "7e5ecd29dc",
+  "title": "Kalen’s Closet expects to help more than 200 Chino Valley students this Christmas",
+  "url": "https://www.dcourier.com/news/kalen-s-closet-expects-to-help-more-than-200-chino-valley-students-this-christmas/article_fa931f78-9661-4e7d-995d-4e2e57eac686.html",
+  "source": "Daily Courier",
+  "category": "local",
+  "published": "2026-12-16T00:00-07:00",
+  "summary": "Low-income parents of children in the Chino Valley Unified School District can visit Kalen’s Closet on the district campus to pick up Christmas gifts, clothing and other necessities for their children."
+ },
+ {
+  "id": "ebd90c02fd",
+  "title": "Yavapai College board approves $300,000 presidential contract",
+  "url": "https://www.dcourier.com/news/yavapai-college-board-approves-300-000-presidential-contract/article_358deda3-58e5-4161-85ae-f8fa5a8e5aa6.html",
+  "source": "Daily Courier",
+  "category": "local",
+  "published": "2026-12-15T14:26-07:00",
+  "summary": "Following several closed-door negotiation sessions, the Yavapai College Governing Board unanimously approved incoming president Dr. Doug Berry’s five-year contract on Tuesday, Dec. 15."
+ },
+ {
+  "id": "dc1fdbe351",
+  "title": "Prescott seeks applicants for boards, commissions and committees",
+  "url": "https://www.dcourier.com/news/prescott-seeks-applicants-for-boards-commissions-and-committees/article_f5b87439-ac6d-4aa5-a15d-c711f6c2b534.html",
+  "source": "Daily Courier",
+  "category": "local",
+  "published": "2026-12-15T14:06-07:00",
+  "summary": "The City of Prescott is taking applications, but not for paying positions."
+ },
+ {
+  "id": "d8244081fc",
+  "title": "Prescott volunteer group honors Rosalie Kullman for helping neighbors",
+  "url": "https://www.dcourier.com/news/prescott-volunteer-group-honors-rosalie-kullman-for-helping-neighbors/article_ba5c8489-f69d-454f-87b5-da7c701d9e09.html",
+  "source": "Daily Courier",
+  "category": "local",
+  "published": "2026-12-15T11:44-07:00",
+  "summary": "Finding and Making the Good, a Prescott volunteer group, surprised Rosalie Kullman with a recognition at the Campfire Restaurant in December. Friends invited Kullman to lunch, where members of the group were waiting to…"
+ },
+ {
+  "id": "61342d63ae",
+  "title": "Public input leads the way in first historic preservation plan update since 1998",
+  "url": "https://www.dcourier.com/news/public-input-leads-the-way-in-first-historic-preservation-plan-update-since-1998/article_d175a68c-667d-44e8-bf33-e4a38ab239d8.html",
+  "source": "Daily Courier",
+  "category": "local",
+  "published": "2026-12-15T11:10-07:00",
+  "summary": "Prescott’s Community Development department moved one step closer to updating the city’s Historic Preservation Master Plan Monday evening after hosting a successful open house which saw dozens of local residents engage…"
+ },
+ {
+  "id": "6f76cd66ea",
+  "title": "Three residents safely evacuate Prescott Valley home after garage fire",
+  "url": "https://www.dcourier.com/news/three-residents-safely-evacuate-prescott-valley-home-after-garage-fire/article_c696ffff-decf-4fda-a358-7cd775475adf.html",
+  "source": "Daily Courier",
+  "category": "local",
+  "published": "2026-12-15T10:19-07:00",
+  "summary": "Three residents safely evacuated their Prescott Valley home in the 3100 block of Constance Drive after a fire was reported in the garage wall around 12:15 p.m. Monday, Dec. 14."
+ },
+ {
   "id": "a39f73bf38",
   "title": "Clarifying the Facts - Monsoon Flooding",
   "url": "https://www.prescottvalley-az.gov/news_detail_T20_R588.php",
@@ -7,6 +88,15 @@
   "category": "city",
   "published": "2026-12-15T01:20-07:00",
   "summary": ""
+ },
+ {
+  "id": "b6a81c01b9",
+  "title": "Rodeo Roundup: Prescott Frontier Days issues hearty thank you to support groups",
+  "url": "https://www.dcourier.com/news/rodeo-roundup-prescott-frontier-days-issues-hearty-thank-you-to-support-groups/article_bb07c012-2ee2-47ef-ab08-003f306e53c7.html",
+  "source": "Daily Courier",
+  "category": "local",
+  "published": "2026-12-15T00:00-07:00",
+  "summary": "While the dust flies and excitement fills Prescott during Rodeo Week and the 4th of July weekend, there are groups who steadily support Prescott Frontier Days to guarantee the best show for our visitors. Percolating in…"
  },
  {
   "id": "5b7e0ac323",
@@ -27,6 +117,15 @@
   "summary": ""
  },
  {
+  "id": "e7299865ef",
+  "title": "Prescott Valley water regulations for rentals head to state attorney general's office",
+  "url": "https://www.dcourier.com/news/prescott-valley-water-regulations-for-rentals-head-to-state-attorney-generals-office/article_22ab9f36-fb19-43b4-bd5e-28362227902b.html",
+  "source": "Daily Courier",
+  "category": "local",
+  "published": "2026-12-14T17:00-07:00",
+  "summary": "The State Attorney General’s office will investigate whether there is a conflict between the state Groundwater Management Act and a 2024 Prescott Valley law requiring developers of short-term housing to guarantee a…"
+ },
+ {
   "id": "96187b5ab1",
   "title": "Animal Services Accepting Blankets & Towels Donations",
   "url": "https://www.prescottvalley-az.gov/news_detail_T20_R752.php",
@@ -34,6 +133,24 @@
   "category": "city",
   "published": "2026-12-14T15:32-07:00",
   "summary": ""
+ },
+ {
+  "id": "9894124251",
+  "title": "Prescott PD increasing patrols in response to daily school bus traffic violations",
+  "url": "https://www.dcourier.com/news/prescott-pd-increasing-patrols-in-response-to-daily-school-bus-traffic-violations/article_d0ba2525-75b1-4332-9f3f-b2c0dc87fc26.html",
+  "source": "Daily Courier",
+  "category": "local",
+  "published": "2026-12-14T15:32-07:00",
+  "summary": "The Prescott Police Department is increasing road patrols during school bus hours in response to reports of rising traffic violations. Attempting to pass buses with their stop arm extended from either direction of…"
+ },
+ {
+  "id": "e0952906a9",
+  "title": "Woman wanted in California vehicular homicide case arrested in Prescott",
+  "url": "https://www.dcourier.com/news/woman-wanted-in-california-vehicular-homicide-case-arrested-in-prescott/article_659f2f0e-34db-4e82-b1f4-3d5d22ae6e7a.html",
+  "source": "Daily Courier",
+  "category": "local",
+  "published": "2026-12-14T14:45-07:00",
+  "summary": "A 36-year-old woman wanted in California for vehicular homicide was arrested in Prescott Dec. 3, according to the Prescott Police Department."
  },
  {
   "id": "63a0b9f94e",
@@ -45,31 +162,49 @@
   "summary": ""
  },
  {
-  "id": "53a9946893",
-  "title": "AZ General ACE in Chino Valley earns Retailer of the Year honors",
-  "url": "https://www.dcourier.com/news/az-general-ace-in-chino-valley-earns-retailer-of-the-year-honors/article_88d4f876-bc2b-46de-ad1e-a255afca39bb.html",
+  "id": "8d0bc2698f",
+  "title": "Western Heritage Theatre uses hologram machine to bring back the Old West",
+  "url": "https://www.dcourier.com/news/western-heritage-theatre-uses-hologram-machine-to-bring-back-the-old-west/article_03d2e8fb-c81b-423d-82a3-28cde2c067a7.html",
   "source": "Daily Courier",
   "category": "local",
-  "published": "2026-12-13T00:00-07:00",
-  "summary": "State Rep. Selina Bliss visited Chino Valley on Dec. 4 to present the Arizona Retailer of the Year Award for Legislative District 1 to Brenda Sheets, owner of AZ General Ace Hardware Supply."
+  "published": "2026-12-14T11:40-07:00",
+  "summary": "A host of new exhibits have hit the halls of Dennis Gallagher’s Western Heritage Center, with new technology playing a huge role in how future visitors will experience Prescott’s Old West history."
  },
  {
-  "id": "b7dd85ab62",
-  "title": "PV mayor kicks off third term",
-  "url": "https://www.dcourier.com/news/pv-mayor-kicks-off-third-term/article_1a771659-19c6-4b7f-8b0d-6adb39b4dc11.html",
+  "id": "1abb22db30",
+  "title": "Prescott Valley propositions next steps",
+  "url": "https://www.dcourier.com/news/prescott-valley-propositions-next-steps/article_96493843-0db9-485b-9275-038efdcffb14.html",
   "source": "Daily Courier",
   "category": "local",
-  "published": "2026-12-13T00:00-07:00",
-  "summary": "Kell Palguta was sworn in for a third term as mayor of Prescott Valley last week, setting the stage for an administration that will run through 2030."
+  "published": "2026-12-14T00:00-07:00",
+  "summary": "After a contentious election process, Prescott Valley residents voiced a resounding “no” on three ballot propositions on Nov. 3. Now, the Town and the Fain Signature Group is dealing with next steps."
  },
  {
-  "id": "70bb74dc0b",
-  "title": "Santa’s Mailbox Trail wraps up a season of holiday cheer and community spirit",
-  "url": "https://www.dcourier.com/news/santa-s-mailbox-trail-wraps-up-a-season-of-holiday-cheer-and-community-spirit/article_960b5902-fb06-4685-8a9c-fcbe554771fc.html",
+  "id": "d697ed6f02",
+  "title": "From the Archives: PV resolutions from 40 years ago",
+  "url": "https://www.dcourier.com/news/from-the-archives-pv-resolutions-from-40-years-ago/article_f19f479d-3400-4477-9bc1-84e342689b68.html",
   "source": "Daily Courier",
   "category": "local",
-  "published": "2026-12-13T00:00-07:00",
-  "summary": "The spirit of Christmas came alive throughout the greater Prescott area this holiday season as The Daily Courier’s Santa’s Mailbox Trail brought together local businesses, families and community members for a festive…"
+  "published": "2026-12-14T00:00-07:00",
+  "summary": "Prescott Valley has come a long way since its fairly recent incorporation in 1978. At the time, roughly 1,500 people lived in the area. Today, the community outpaces Prescott and the surrounding towns in population size…"
+ },
+ {
+  "id": "f6796e54b4",
+  "title": "Prescott Valley food bank sees demand double after Arizona SNAP cuts",
+  "url": "https://www.dcourier.com/news/prescott-valley-food-bank-sees-demand-double-after-arizona-snap-cuts/article_fdedd3bd-d02a-4040-ac5a-11864be40cbe.html",
+  "source": "Daily Courier",
+  "category": "local",
+  "published": "2026-12-14T00:00-07:00",
+  "summary": "Prescott Valley’s Community Cupboard food bank is preparing for a busy winter following an explosive year of growth caused by Arizonans loss of food stamp benefits, a policy change which has more than doubled the number…"
+ },
+ {
+  "id": "9244425ee1",
+  "title": "Prescott Valley’s utilities director is looking for a deputy",
+  "url": "https://www.dcourier.com/news/prescott-valley-s-utilities-director-is-looking-for-a-deputy/article_f55c18b3-38e3-47b6-a3a7-fc1bfbc755c4.html",
+  "source": "Daily Courier",
+  "category": "local",
+  "published": "2026-12-14T00:00-07:00",
+  "summary": "The Town of Prescott Valley is actively hiring a deputy utilities director. That means it is looking for a right hand for the town’s brand new Utilities Director Josef Kennis, who took office on October 19 following the…"
  },
  {
   "id": "8967a2620e",
@@ -144,69 +279,6 @@
   "summary": ""
  },
  {
-  "id": "6aa7122233",
-  "title": "Prescott author uses Christmas City as new novel’s inspiration",
-  "url": "https://www.dcourier.com/news/prescott-author-uses-christmas-city-as-new-novel-s-inspiration/article_e7841d85-04fc-43a5-ad2a-6ef86403b1f4.html",
-  "source": "Daily Courier",
-  "category": "local",
-  "published": "2026-12-11T14:04-07:00",
-  "summary": "This holiday season Christmas City has become more than one of Arizona’s favorite holiday spots, it’s become the subject of a novel."
- },
- {
-  "id": "0796e8450a",
-  "title": "New rooms, same old charm: Hotel St. Michael preps for 125th anniversary",
-  "url": "https://www.dcourier.com/news/new-rooms-same-old-charm-hotel-st-michael-preps-for-125th-anniversary/article_5d135b2a-dda1-4067-b30a-f5b7b595ea67.html",
-  "source": "Daily Courier",
-  "category": "local",
-  "published": "2026-12-11T13:25-07:00",
-  "summary": "Prescott’s iconic Hotel St. Michael has received a much-needed renovation just in time for its 125th anniversary this holiday season."
- },
- {
-  "id": "dae966a0ca",
-  "title": "Prescott man faces felony charges after hours-long standoff",
-  "url": "https://www.dcourier.com/news/prescott-man-faces-felony-charges-after-hours-long-standoff/article_9f43e4b5-5304-4988-9ec7-f455bb03381b.html",
-  "source": "Daily Courier",
-  "category": "local",
-  "published": "2026-12-11T09:37-07:00",
-  "summary": "Prescott police arrested 30-year-old Hampton Dodd Worboys on Thursday, Dec. 10, after nearly three hours of negotiations at a residence in the 700 block of Douglas Lane."
- },
- {
-  "id": "777719eba5",
-  "title": "PUSD board welcomes new member, honors outgoing Goligoski",
-  "url": "https://www.dcourier.com/news/pusd-board-welcomes-new-member-honors-outgoing-goligoski/article_9928a22c-01f5-42e4-8ecf-9e290a47ea6e.html",
-  "source": "Daily Courier",
-  "category": "local",
-  "published": "2026-12-11T00:00-07:00",
-  "summary": "Two members were sworn into the Prescott Unified School District board on Tuesday, Dec. 8, drawing an audience as the district community welcomed new leadership and said goodbye to a beloved member."
- },
- {
-  "id": "9a9be727bc",
-  "title": "The Launch Pad's annual Christmas City Santa Run happening tomorrow",
-  "url": "https://www.dcourier.com/news/the-launch-pads-annual-christmas-city-santa-run-happening-tomorrow/article_0cfb8158-d925-43ad-8b75-16923db51c8e.html",
-  "source": "Daily Courier",
-  "category": "local",
-  "published": "2026-12-10T15:40-07:00",
-  "summary": "The Launch Pad Teen Center is hosting its 8th annual Christmas City Santa Run on Saturday, Dec. 12 at Prescott’s Brownlow Trail."
- },
- {
-  "id": "6b3894f1d9",
-  "title": "Prescott council dissolves city charter committee",
-  "url": "https://www.dcourier.com/news/prescott-council-dissolves-city-charter-committee/article_7dea543f-d5a2-4020-8fbb-13ccf9d33bbb.html",
-  "source": "Daily Courier",
-  "category": "local",
-  "published": "2026-12-10T15:13-07:00",
-  "summary": "A contested city council vote Tuesday evening officially dissolved Prescott’s Charter Review Committee, despite the committee’s significant support from the public."
- },
- {
-  "id": "1b5d3a0623",
-  "title": "Prescott National Forest plans pile burns through February",
-  "url": "https://www.dcourier.com/news/prescott-national-forest-plans-pile-burns-through-february/article_8d96a87b-4d2d-4b02-9760-909f6fd9b8db.html",
-  "source": "Daily Courier",
-  "category": "local",
-  "published": "2026-12-10T10:03-07:00",
-  "summary": "Prescott National Forest fire managers plan to continue prescribed pile burning at several locations in the Bradshaw Ranger District through February 2027, as conditions allow. Crews will burn piles of branches and…"
- },
- {
   "id": "n1",
   "title": "CDBG Training",
   "url": "https://prescott-az.gov/cdbg-training/",
@@ -232,96 +304,6 @@
   "category": "city",
   "published": "2026-12-10T08:00-07:00",
   "summary": "A recap from the Mayor Pro Tem."
- },
- {
-  "id": "c8631fd985",
-  "title": "Prescott Palette: Paying it forward - John Murphy",
-  "url": "https://www.dcourier.com/news/prescott-palette-paying-it-forward---john-murphy/article_82fb58f3-71aa-47d6-8ef0-c52f628f2009.html",
-  "source": "Daily Courier",
-  "category": "local",
-  "published": "2026-12-10T00:00-07:00",
-  "summary": "How you approach family tragedies and challenges, occasionally result in a positive that ultimately, and unexpectedly benefit many. So it was for John Murphy and his wife Lisa."
- },
- {
-  "id": "693e887b1d",
-  "title": "Acrobats, Drones, and a Flying Cellist: Cirque Musica Comes to Prescott Valley",
-  "url": "https://www.dcourier.com/news/acrobats-drones-and-a-flying-cellist-cirque-musica-comes-to-prescott-valley/article_9b55ba76-0706-4912-9651-0857b4158b83.html",
-  "source": "Daily Courier",
-  "category": "local",
-  "published": "2026-12-09T19:30-07:00",
-  "summary": "Gravity-defying acrobats and world-class circus artistry bring the magic of the Christmas season to life in Cirque Musica Holiday Wonderland, which returns to Prescott Valley’s Findlay Toyota Center on Sunday, Dec. 13…"
- },
- {
-  "id": "296ac80604",
-  "title": "Latest round of musical chairs in Dewey-Humboldt hasn't stopped yet",
-  "url": "https://www.dcourier.com/news/latest-round-of-musical-chairs-in-dewey-humboldt-hasnt-stopped-yet/article_61b8f43f-1963-44cb-9b23-d91e58044229.html",
-  "source": "Daily Courier",
-  "category": "local",
-  "published": "2026-12-09T17:27-07:00",
-  "summary": "More surprise changes of leadership in Dewey-Humboldt emerged Tuesday as the town’s newly-installed council got down to business, with a former councilmember returning to a recently vacated seat, and a newly-appointed…"
- },
- {
-  "id": "5dfd8573ab",
-  "title": "$15.5 million requested for flood recovery in the Verde Valley",
-  "url": "https://www.dcourier.com/news/15-5-million-requested-for-flood-recovery-in-the-verde-valley/article_0bfa8f3c-1447-419c-baad-1d61af2703af.html",
-  "source": "Daily Courier",
-  "category": "local",
-  "published": "2026-12-09T17:00-07:00",
-  "summary": "Over 760 homes in the Verde Valley were impacted by flooding in the first days of November, according to updated numbers shared by Yavapai County and Red Cross officials at an information session on Dec. 7. The county…"
- },
- {
-  "id": "d3acae57be",
-  "title": "Prescott accepts $500,000 from APS for new trail connection at Watson Woods preserve",
-  "url": "https://www.dcourier.com/news/prescott-accepts-500-000-from-aps-for-new-trail-connection-at-watson-woods-preserve/article_baf87a85-0f63-4e15-a1e5-412042720df3.html",
-  "source": "Daily Courier",
-  "category": "local",
-  "published": "2026-12-09T15:16-07:00",
-  "summary": "The Prescott City Council has unanimously accepted a $500,000 donation from APS to Prescott’s Recreation Services department for the creation of a multi-use trail connection at the southern end of the 126-acre Watson…"
- },
- {
-  "id": "99092883ba",
-  "title": "Former PHS teacher sentenced to 10 years in state prison in sexual exploitation of a minor case",
-  "url": "https://www.dcourier.com/news/former-phs-teacher-sentenced-to-10-years-in-state-prison-in-sexual-exploitation-of-a/article_1ed1856f-0041-4e5d-a82d-d061f8e3a81a.html",
-  "source": "Daily Courier",
-  "category": "local",
-  "published": "2026-12-09T14:46-07:00",
-  "summary": "Former Prescott High School teacher Scott Douglas Miller was sentenced to 10 years in state prison on Monday, Nov. 23 after pleading guilty to one count of sexual exploitation of a minor and two counts of attempted…"
- },
- {
-  "id": "3d39dc37c0",
-  "title": "Chino Valley High School hosts its first student film festival tonight",
-  "url": "https://www.dcourier.com/news/chino-valley-high-school-hosts-its-first-student-film-festival-tonight/article_72e1eefc-7f67-47c7-b81b-f421365b48ac.html",
-  "source": "Daily Courier",
-  "category": "local",
-  "published": "2026-12-09T14:01-07:00",
-  "summary": "Editor’s note: Jesse Ickler is a former reporter for The Daily Courier."
- },
- {
-  "id": "8688d4f107",
-  "title": "Prescott area to test Smart911 emergency alerts Dec. 16",
-  "url": "https://www.dcourier.com/news/prescott-area-to-test-smart911-emergency-alerts-dec-16/article_1e8b6f74-e331-43e1-9a23-35d578c624da.html",
-  "source": "Daily Courier",
-  "category": "local",
-  "published": "2026-12-09T12:17-07:00",
-  "summary": "The Prescott Regional Communications Center will test the Prescott Regional Emergency Notification System from 8 a.m. to noon Wednesday, Dec. 16, 2026."
- },
- {
-  "id": "7e9a897c66",
-  "title": "Four Prescott-area residents identified in fatal plane crash near Flagstaff",
-  "url": "https://www.dcourier.com/news/four-prescott-area-residents-identified-in-fatal-plane-crash-near-flagstaff/article_f8c2e98a-2da5-4475-90f4-072f4a88ad77.html",
-  "source": "Daily Courier",
-  "category": "local",
-  "published": "2026-12-09T12:08-07:00",
-  "summary": "The Coconino County Sheriff’s Office has identified four Prescott-area residents who died in a Dec. 3 plane crash northwest of Flagstaff."
- },
- {
-  "id": "d549c52c60",
-  "title": "Prescott announces Christmas and New Year’s closures, collection changes",
-  "url": "https://www.dcourier.com/news/prescott-announces-christmas-and-new-year-s-closures-collection-changes/article_5d29df17-cb12-4e12-9f26-c011b392aea9.html",
-  "source": "Daily Courier",
-  "category": "local",
-  "published": "2026-12-09T10:47-07:00",
-  "summary": "The City of Prescott and several city services will have modified hours and schedules for Christmas and New Years days."
  },
  {
   "id": "n3",
