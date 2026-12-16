@@ -1,53 +1,5 @@
 [
  {
-  "id": "320437314b",
-  "title": "A Common Endeavor",
-  "date": "2026-12-16",
-  "end_date": null,
-  "time": "9:45 AM – 11:30 AM",
-  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
-  "url": "https://prescottpl.librarycalendar.com/event/common-endeavor-13184",
-  "source": "Prescott Public Library",
-  "category": "Community",
-  "description": "An Elevated Conversation"
- },
- {
-  "id": "61546e91a0",
-  "title": "Baby and Me Storytime",
-  "date": "2026-12-16",
-  "end_date": null,
-  "time": "10:00 AM – 10:30 AM",
-  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
-  "url": "https://prescottpl.librarycalendar.com/event/baby-and-me-storytime-11753",
-  "source": "Prescott Public Library",
-  "category": "Library",
-  "description": "New day and time, same great Storytime!"
- },
- {
-  "id": "7c91a117df",
-  "title": "Librarian In Charge Handbook",
-  "date": "2026-12-16",
-  "end_date": null,
-  "time": "10:00 AM – 11:00 AM",
-  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
-  "url": "https://prescottpl.librarycalendar.com/event/librarian-charge-handbook-12854",
-  "source": "Prescott Public Library",
-  "category": "Community",
-  "description": ""
- },
- {
-  "id": "0bc241849b",
-  "title": "Toddler Storytime",
-  "date": "2026-12-16",
-  "end_date": null,
-  "time": "11:00 AM – 11:30 AM",
-  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
-  "url": "https://prescottpl.librarycalendar.com/event/toddler-storytime-11678",
-  "source": "Prescott Public Library",
-  "category": "Library",
-  "description": "New day and time, same great Storytime! Toddler Storytime will last about 25 minutes, but you are invited to stay and play and connect with other families."
- },
- {
   "id": "613f074dc0",
   "title": "Prescott Sportsmens Club",
   "date": "2026-12-16",
@@ -549,7 +501,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/baby-and-me-storytime-11756",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day and time, same great Storytime!"
+  "description": ""
  },
  {
   "id": "690c074f43",
@@ -561,7 +513,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/toddler-storytime-11681",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day and time, same great Storytime! Toddler Storytime will last about 25 minutes, but you are invited to stay and play and connect with other families."
+  "description": "Toddler Storytime will last about 25 minutes, but you are invited to stay and play and connect with other families."
  },
  {
   "id": "938edc5780",
@@ -633,7 +585,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/copy-preschool-storytime-11609",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day, same great Storytime! Foster your child’s love of books, learning, and the library with stories, songs, and activities for children (ages 3-5) and their grownups. Siblings are always…"
+  "description": "Foster your child’s love of books, learning, and the library with stories, songs, and activities for children (ages 3-5) and their grownups. Siblings are always welcome. Preschool Storytime will last…"
  },
  {
   "id": "71bc2f8987",
@@ -873,7 +825,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/baby-and-me-storytime-11757",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day and time, same great Storytime!"
+  "description": ""
  },
  {
   "id": "726067acf7",
@@ -885,7 +837,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/toddler-storytime-11682",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day and time, same great Storytime! Toddler Storytime will last about 25 minutes, but you are invited to stay and play and connect with other families."
+  "description": "Toddler Storytime will last about 25 minutes, but you are invited to stay and play and connect with other families."
  },
  {
   "id": "e46575ed9d",
@@ -957,7 +909,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/copy-preschool-storytime-11610",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day, same great Storytime! Foster your child’s love of books, learning, and the library with stories, songs, and activities for children (ages 3-5) and their grownups. Siblings are always…"
+  "description": "Foster your child’s love of books, learning, and the library with stories, songs, and activities for children (ages 3-5) and their grownups. Siblings are always welcome. Preschool Storytime will last…"
  },
  {
   "id": "3f56c3094c",
@@ -1209,7 +1161,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/baby-and-me-storytime-11758",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day and time, same great Storytime!"
+  "description": ""
  },
  {
   "id": "cc53002f0f",
@@ -1233,7 +1185,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/toddler-storytime-11683",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day and time, same great Storytime! Toddler Storytime will last about 25 minutes, but you are invited to stay and play and connect with other families."
+  "description": "Toddler Storytime will last about 25 minutes, but you are invited to stay and play and connect with other families."
  },
  {
   "id": "53f654b1ab",
@@ -1293,7 +1245,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/copy-preschool-storytime-11611",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day, same great Storytime! Foster your child’s love of books, learning, and the library with stories, songs, and activities for children (ages 3-5) and their grownups. Siblings are always…"
+  "description": "Foster your child’s love of books, learning, and the library with stories, songs, and activities for children (ages 3-5) and their grownups. Siblings are always welcome. Preschool Storytime will last…"
  },
  {
   "id": "54bc5ce7e2",
@@ -1437,7 +1389,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/baby-and-me-storytime-11759",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day and time, same great Storytime!"
+  "description": ""
  },
  {
   "id": "868f1c16fb",
@@ -1449,7 +1401,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/toddler-storytime-11684",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day and time, same great Storytime! Toddler Storytime will last about 25 minutes, but you are invited to stay and play and connect with other families."
+  "description": "Toddler Storytime will last about 25 minutes, but you are invited to stay and play and connect with other families."
  },
  {
   "id": "75b831660a",
@@ -1521,7 +1473,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/copy-preschool-storytime-11612",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day, same great Storytime! Foster your child’s love of books, learning, and the library with stories, songs, and activities for children (ages 3-5) and their grownups. Siblings are always…"
+  "description": "Foster your child’s love of books, learning, and the library with stories, songs, and activities for children (ages 3-5) and their grownups. Siblings are always welcome. Preschool Storytime will last…"
  },
  {
   "id": "b2c25889fa",
@@ -1677,7 +1629,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/baby-and-me-storytime-11760",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day and time, same great Storytime!"
+  "description": ""
  },
  {
   "id": "b24451a8ea",
@@ -1689,7 +1641,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/toddler-storytime-11685",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day and time, same great Storytime! Toddler Storytime will last about 25 minutes, but you are invited to stay and play and connect with other families."
+  "description": "Toddler Storytime will last about 25 minutes, but you are invited to stay and play and connect with other families."
  },
  {
   "id": "8d5c611746",
@@ -1749,7 +1701,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/copy-preschool-storytime-11613",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day, same great Storytime! Foster your child’s love of books, learning, and the library with stories, songs, and activities for children (ages 3-5) and their grownups. Siblings are always…"
+  "description": "Foster your child’s love of books, learning, and the library with stories, songs, and activities for children (ages 3-5) and their grownups. Siblings are always welcome. Preschool Storytime will last…"
  },
  {
   "id": "d77782d469",
@@ -1908,6 +1860,30 @@
   "description": "Elevated Spiritual Conversation"
  },
  {
+  "id": "7fa45802fb",
+  "title": "Baby and Me Storytime",
+  "date": "2027-02-10",
+  "end_date": null,
+  "time": "10:00 AM – 10:30 AM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/baby-and-me-storytime-11761",
+  "source": "Prescott Public Library",
+  "category": "Library",
+  "description": ""
+ },
+ {
+  "id": "3a1df6e0e6",
+  "title": "Toddler Storytime",
+  "date": "2027-02-10",
+  "end_date": null,
+  "time": "11:00 AM – 11:30 AM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/toddler-storytime-11686",
+  "source": "Prescott Public Library",
+  "category": "Library",
+  "description": "Toddler Storytime will last about 25 minutes, but you are invited to stay and play and connect with other families."
+ },
+ {
   "id": "d9c6f61514",
   "title": "Men's Support Circle",
   "date": "2027-02-10",
@@ -1953,7 +1929,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/copy-preschool-storytime-11614",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day, same great Storytime! Foster your child’s love of books, learning, and the library with stories, songs, and activities for children (ages 3-5) and their grownups. Siblings are always…"
+  "description": "Foster your child’s love of books, learning, and the library with stories, songs, and activities for children (ages 3-5) and their grownups. Siblings are always welcome. Preschool Storytime will last…"
  },
  {
   "id": "fef86421b4",
@@ -2109,7 +2085,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/baby-and-me-storytime-11762",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day and time, same great Storytime!"
+  "description": ""
  },
  {
   "id": "daccd7a8fb",
@@ -2133,7 +2109,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/toddler-storytime-11687",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day and time, same great Storytime! Toddler Storytime will last about 25 minutes, but you are invited to stay and play and connect with other families."
+  "description": "Toddler Storytime will last about 25 minutes, but you are invited to stay and play and connect with other families."
  },
  {
   "id": "fce7807686",
@@ -2169,7 +2145,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/copy-preschool-storytime-11615",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day, same great Storytime! Foster your child’s love of books, learning, and the library with stories, songs, and activities for children (ages 3-5) and their grownups. Siblings are always…"
+  "description": "Foster your child’s love of books, learning, and the library with stories, songs, and activities for children (ages 3-5) and their grownups. Siblings are always welcome. Preschool Storytime will last…"
  },
  {
   "id": "b117cb56d0",
@@ -2313,7 +2289,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/baby-and-me-storytime-11763",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day and time, same great Storytime!"
+  "description": ""
  },
  {
   "id": "56c953ef24",
@@ -2325,7 +2301,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/toddler-storytime-11688",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day and time, same great Storytime! Toddler Storytime will last about 25 minutes, but you are invited to stay and play and connect with other families."
+  "description": "Toddler Storytime will last about 25 minutes, but you are invited to stay and play and connect with other families."
  },
  {
   "id": "e2e894ba42",
@@ -2361,7 +2337,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/copy-preschool-storytime-11616",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day, same great Storytime! Foster your child’s love of books, learning, and the library with stories, songs, and activities for children (ages 3-5) and their grownups. Siblings are always…"
+  "description": "Foster your child’s love of books, learning, and the library with stories, songs, and activities for children (ages 3-5) and their grownups. Siblings are always welcome. Preschool Storytime will last…"
  },
  {
   "id": "1d6997fc4d",
@@ -2481,7 +2457,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/baby-and-me-storytime-11764",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day and time, same great Storytime!"
+  "description": ""
  },
  {
   "id": "06967348c8",
@@ -2493,7 +2469,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/toddler-storytime-11689",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day and time, same great Storytime! Toddler Storytime will last about 25 minutes, but you are invited to stay and play and connect with other families."
+  "description": "Toddler Storytime will last about 25 minutes, but you are invited to stay and play and connect with other families."
  },
  {
   "id": "9aba5e2184",
@@ -2541,7 +2517,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/copy-preschool-storytime-11617",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day, same great Storytime! Foster your child’s love of books, learning, and the library with stories, songs, and activities for children (ages 3-5) and their grownups. Siblings are always…"
+  "description": "Foster your child’s love of books, learning, and the library with stories, songs, and activities for children (ages 3-5) and their grownups. Siblings are always welcome. Preschool Storytime will last…"
  },
  {
   "id": "f0a2e83738",
@@ -2640,6 +2616,30 @@
   "description": "Kin (2026) by Tayari Jones"
  },
  {
+  "id": "b4c7e42a4a",
+  "title": "Baby and Me Storytime",
+  "date": "2027-03-10",
+  "end_date": null,
+  "time": "10:00 AM – 10:30 AM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/baby-and-me-storytime-11765",
+  "source": "Prescott Public Library",
+  "category": "Library",
+  "description": ""
+ },
+ {
+  "id": "f11fd976b0",
+  "title": "Toddler Storytime",
+  "date": "2027-03-10",
+  "end_date": null,
+  "time": "11:00 AM – 11:30 AM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/toddler-storytime-11690",
+  "source": "Prescott Public Library",
+  "category": "Library",
+  "description": "Toddler Storytime will last about 25 minutes, but you are invited to stay and play and connect with other families."
+ },
+ {
   "id": "30379516e7",
   "title": "Men's Support Circle",
   "date": "2027-03-10",
@@ -2685,7 +2685,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/copy-preschool-storytime-11618",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day, same great Storytime! Foster your child’s love of books, learning, and the library with stories, songs, and activities for children (ages 3-5) and their grownups. Siblings are always…"
+  "description": "Foster your child’s love of books, learning, and the library with stories, songs, and activities for children (ages 3-5) and their grownups. Siblings are always welcome. Preschool Storytime will last…"
  },
  {
   "id": "2d939b2b11",
@@ -2793,7 +2793,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/baby-and-me-storytime-11766",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day and time, same great Storytime!"
+  "description": ""
  },
  {
   "id": "b028ea0421",
@@ -2817,7 +2817,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/toddler-storytime-11691",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day and time, same great Storytime! Toddler Storytime will last about 25 minutes, but you are invited to stay and play and connect with other families."
+  "description": "Toddler Storytime will last about 25 minutes, but you are invited to stay and play and connect with other families."
  },
  {
   "id": "dc042aeabe",
@@ -2853,7 +2853,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/copy-preschool-storytime-11619",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day, same great Storytime! Foster your child’s love of books, learning, and the library with stories, songs, and activities for children (ages 3-5) and their grownups. Siblings are always…"
+  "description": "Foster your child’s love of books, learning, and the library with stories, songs, and activities for children (ages 3-5) and their grownups. Siblings are always welcome. Preschool Storytime will last…"
  },
  {
   "id": "c9265e8171",
@@ -2949,7 +2949,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/baby-and-me-storytime-11767",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day and time, same great Storytime!"
+  "description": ""
  },
  {
   "id": "3a9f47b327",
@@ -2961,7 +2961,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/toddler-storytime-11692",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day and time, same great Storytime! Toddler Storytime will last about 25 minutes, but you are invited to stay and play and connect with other families."
+  "description": "Toddler Storytime will last about 25 minutes, but you are invited to stay and play and connect with other families."
  },
  {
   "id": "8dce54c37c",
@@ -2997,7 +2997,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/copy-preschool-storytime-11620",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day, same great Storytime! Foster your child’s love of books, learning, and the library with stories, songs, and activities for children (ages 3-5) and their grownups. Siblings are always…"
+  "description": "Foster your child’s love of books, learning, and the library with stories, songs, and activities for children (ages 3-5) and their grownups. Siblings are always welcome. Preschool Storytime will last…"
  },
  {
   "id": "c039e36df9",
@@ -3069,7 +3069,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/baby-and-me-storytime-11768",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day and time, same great Storytime!"
+  "description": ""
  },
  {
   "id": "5f0e1534a4",
@@ -3081,7 +3081,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/toddler-storytime-11693",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day and time, same great Storytime! Toddler Storytime will last about 25 minutes, but you are invited to stay and play and connect with other families."
+  "description": "Toddler Storytime will last about 25 minutes, but you are invited to stay and play and connect with other families."
  },
  {
   "id": "e8688bce5e",
@@ -3129,7 +3129,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/copy-preschool-storytime-11621",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day, same great Storytime! Foster your child’s love of books, learning, and the library with stories, songs, and activities for children (ages 3-5) and their grownups. Siblings are always…"
+  "description": "Foster your child’s love of books, learning, and the library with stories, songs, and activities for children (ages 3-5) and their grownups. Siblings are always welcome. Preschool Storytime will last…"
  },
  {
   "id": "e86189e983",
@@ -3249,7 +3249,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/baby-and-me-storytime-11769",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day and time, same great Storytime!"
+  "description": ""
  },
  {
   "id": "abcf58849f",
@@ -3261,7 +3261,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/toddler-storytime-11694",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day and time, same great Storytime! Toddler Storytime will last about 25 minutes, but you are invited to stay and play and connect with other families."
+  "description": "Toddler Storytime will last about 25 minutes, but you are invited to stay and play and connect with other families."
  },
  {
   "id": "f0ebda237f",
@@ -3321,7 +3321,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/copy-preschool-storytime-11622",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day, same great Storytime! Foster your child’s love of books, learning, and the library with stories, songs, and activities for children (ages 3-5) and their grownups. Siblings are always…"
+  "description": "Foster your child’s love of books, learning, and the library with stories, songs, and activities for children (ages 3-5) and their grownups. Siblings are always welcome. Preschool Storytime will last…"
  },
  {
   "id": "a8a68bd6be",
@@ -3441,7 +3441,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/baby-and-me-storytime-11770",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day and time, same great Storytime!"
+  "description": ""
  },
  {
   "id": "97cff35339",
@@ -3537,7 +3537,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/baby-and-me-storytime-11771",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day and time, same great Storytime!"
+  "description": ""
  },
  {
   "id": "d6b84edefe",
@@ -3561,7 +3561,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/toddler-storytime-11696",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day and time, same great Storytime! Toddler Storytime will last about 25 minutes, but you are invited to stay and play and connect with other families."
+  "description": "Toddler Storytime will last about 25 minutes, but you are invited to stay and play and connect with other families."
  },
  {
   "id": "e74792f82c",
@@ -3585,7 +3585,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/copy-preschool-storytime-11624",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day, same great Storytime! Foster your child’s love of books, learning, and the library with stories, songs, and activities for children (ages 3-5) and their grownups. Siblings are always…"
+  "description": "Foster your child’s love of books, learning, and the library with stories, songs, and activities for children (ages 3-5) and their grownups. Siblings are always welcome. Preschool Storytime will last…"
  },
  {
   "id": "4bdfbd3b82",
@@ -3645,7 +3645,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/baby-and-me-storytime-11772",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day and time, same great Storytime!"
+  "description": ""
  },
  {
   "id": "d9f381bd02",
@@ -3657,7 +3657,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/toddler-storytime-11697",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day and time, same great Storytime! Toddler Storytime will last about 25 minutes, but you are invited to stay and play and connect with other families."
+  "description": "Toddler Storytime will last about 25 minutes, but you are invited to stay and play and connect with other families."
  },
  {
   "id": "b6dfd1c6ed",
@@ -3669,7 +3669,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/copy-preschool-storytime-11625",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day, same great Storytime! Foster your child’s love of books, learning, and the library with stories, songs, and activities for children (ages 3-5) and their grownups. Siblings are always…"
+  "description": "Foster your child’s love of books, learning, and the library with stories, songs, and activities for children (ages 3-5) and their grownups. Siblings are always welcome. Preschool Storytime will last…"
  },
  {
   "id": "41d5e0d34e",
@@ -3753,7 +3753,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/baby-and-me-storytime-11773",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day and time, same great Storytime!"
+  "description": ""
  },
  {
   "id": "cc0862a6a1",
@@ -3765,7 +3765,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/toddler-storytime-11698",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day and time, same great Storytime! Toddler Storytime will last about 25 minutes, but you are invited to stay and play and connect with other families."
+  "description": "Toddler Storytime will last about 25 minutes, but you are invited to stay and play and connect with other families."
  },
  {
   "id": "efff0130cd",
@@ -3789,7 +3789,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/copy-preschool-storytime-11626",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day, same great Storytime! Foster your child’s love of books, learning, and the library with stories, songs, and activities for children (ages 3-5) and their grownups. Siblings are always…"
+  "description": "Foster your child’s love of books, learning, and the library with stories, songs, and activities for children (ages 3-5) and their grownups. Siblings are always welcome. Preschool Storytime will last…"
  },
  {
   "id": "7b766d953b",
@@ -3840,6 +3840,30 @@
   "description": "The Secret Life of Sunflowers (2022) by Marta Molnar"
  },
  {
+  "id": "975d804189",
+  "title": "Baby and Me Storytime",
+  "date": "2027-05-12",
+  "end_date": null,
+  "time": "10:00 AM – 10:30 AM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/baby-and-me-storytime-11774",
+  "source": "Prescott Public Library",
+  "category": "Library",
+  "description": ""
+ },
+ {
+  "id": "43336ae443",
+  "title": "Toddler Storytime",
+  "date": "2027-05-12",
+  "end_date": null,
+  "time": "11:00 AM – 11:30 AM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/toddler-storytime-11699",
+  "source": "Prescott Public Library",
+  "category": "Library",
+  "description": "Toddler Storytime will last about 25 minutes, but you are invited to stay and play and connect with other families."
+ },
+ {
   "id": "1aa96e51ac",
   "title": "CrafTea Time: Painting Flowerpots",
   "date": "2027-05-12",
@@ -3873,7 +3897,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/copy-preschool-storytime-11627",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day, same great Storytime! Foster your child’s love of books, learning, and the library with stories, songs, and activities for children (ages 3-5) and their grownups. Siblings are always…"
+  "description": "Foster your child’s love of books, learning, and the library with stories, songs, and activities for children (ages 3-5) and their grownups. Siblings are always welcome. Preschool Storytime will last…"
  },
  {
   "id": "7204dfb440",
@@ -3945,7 +3969,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/baby-and-me-storytime-11775",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day and time, same great Storytime!"
+  "description": ""
  },
  {
   "id": "c62a91b418",
@@ -3969,7 +3993,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/toddler-storytime-11700",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day and time, same great Storytime! Toddler Storytime will last about 25 minutes, but you are invited to stay and play and connect with other families."
+  "description": "Toddler Storytime will last about 25 minutes, but you are invited to stay and play and connect with other families."
  },
  {
   "id": "949657c7c7",
@@ -3993,7 +4017,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/copy-preschool-storytime-11628",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day, same great Storytime! Foster your child’s love of books, learning, and the library with stories, songs, and activities for children (ages 3-5) and their grownups. Siblings are always…"
+  "description": "Foster your child’s love of books, learning, and the library with stories, songs, and activities for children (ages 3-5) and their grownups. Siblings are always welcome. Preschool Storytime will last…"
  },
  {
   "id": "2c41d94046",
@@ -4017,7 +4041,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/baby-and-me-storytime-11776",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day and time, same great Storytime!"
+  "description": ""
  },
  {
   "id": "1f635d4e94",
@@ -4029,7 +4053,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/toddler-storytime-11701",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day and time, same great Storytime! Toddler Storytime will last about 25 minutes, but you are invited to stay and play and connect with other families."
+  "description": "Toddler Storytime will last about 25 minutes, but you are invited to stay and play and connect with other families."
  },
  {
   "id": "7157e10fa0",
@@ -4053,7 +4077,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/copy-preschool-storytime-11629",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day, same great Storytime! Foster your child’s love of books, learning, and the library with stories, songs, and activities for children (ages 3-5) and their grownups. Siblings are always…"
+  "description": "Foster your child’s love of books, learning, and the library with stories, songs, and activities for children (ages 3-5) and their grownups. Siblings are always welcome. Preschool Storytime will last…"
  },
  {
   "id": "0a8b5b1fee",
@@ -4101,7 +4125,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/baby-and-me-storytime-11777",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day and time, same great Storytime!"
+  "description": ""
  },
  {
   "id": "3c3166bf69",
@@ -4113,7 +4137,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/toddler-storytime-11702",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day and time, same great Storytime! Toddler Storytime will last about 25 minutes, but you are invited to stay and play and connect with other families."
+  "description": "Toddler Storytime will last about 25 minutes, but you are invited to stay and play and connect with other families."
  },
  {
   "id": "95b303b92c",
@@ -4137,7 +4161,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/copy-preschool-storytime-11630",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day, same great Storytime! Foster your child’s love of books, learning, and the library with stories, songs, and activities for children (ages 3-5) and their grownups. Siblings are always…"
+  "description": "Foster your child’s love of books, learning, and the library with stories, songs, and activities for children (ages 3-5) and their grownups. Siblings are always welcome. Preschool Storytime will last…"
  },
  {
   "id": "815195bc17",
@@ -4164,6 +4188,30 @@
   "description": "More Than Enough (2026) by Anna Quindlen"
  },
  {
+  "id": "a048690952",
+  "title": "Baby and Me Storytime",
+  "date": "2027-06-09",
+  "end_date": null,
+  "time": "10:00 AM – 10:30 AM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/baby-and-me-storytime-11778",
+  "source": "Prescott Public Library",
+  "category": "Library",
+  "description": ""
+ },
+ {
+  "id": "bbe940b1b4",
+  "title": "Toddler Storytime",
+  "date": "2027-06-09",
+  "end_date": null,
+  "time": "11:00 AM – 11:30 AM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/toddler-storytime-11703",
+  "source": "Prescott Public Library",
+  "category": "Library",
+  "description": "Toddler Storytime will last about 25 minutes, but you are invited to stay and play and connect with other families."
+ },
+ {
   "id": "a87ab94f61",
   "title": "Preschool Storytime",
   "date": "2027-06-10",
@@ -4173,7 +4221,7 @@
   "url": "https://prescottpl.librarycalendar.com/event/copy-preschool-storytime-11631",
   "source": "Prescott Public Library",
   "category": "Library",
-  "description": "New day, same great Storytime! Foster your child’s love of books, learning, and the library with stories, songs, and activities for children (ages 3-5) and their grownups. Siblings are always…"
+  "description": "Foster your child’s love of books, learning, and the library with stories, songs, and activities for children (ages 3-5) and their grownups. Siblings are always welcome. Preschool Storytime will last…"
  },
  {
   "id": "9b94cf59e4",
