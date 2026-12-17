@@ -1,41 +1,5 @@
 [
  {
-  "id": "69dd8f5cf3",
-  "title": "Cookie House Decorating for Kids",
-  "date": "2026-12-17",
-  "end_date": null,
-  "time": "10:00 AM – 11:00 AM",
-  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
-  "url": "https://prescottpl.librarycalendar.com/event/cookie-house-decorating-kids-13948",
-  "source": "Prescott Public Library",
-  "category": "Community",
-  "description": "Decorate graham cracker houses at the 19th annual Cookie House Decorating event! For children of all ages. Seating is limited, so make your group's reservation today. One adult \"helper\" per child…"
- },
- {
-  "id": "a3bed0cab7",
-  "title": "Genealogy Virtual Mentor Session",
-  "date": "2026-12-17",
-  "end_date": null,
-  "time": "10:00 AM – 11:00 AM",
-  "location": "US",
-  "url": "https://prescottpl.librarycalendar.com/event/genealogy-virtual-mentor-session-588",
-  "source": "Prescott Public Library",
-  "category": "Community",
-  "description": ""
- },
- {
-  "id": "5380f5e720",
-  "title": "Preschool Storytime",
-  "date": "2026-12-17",
-  "end_date": null,
-  "time": "10:00 AM – 10:30 AM",
-  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
-  "url": "https://prescottpl.librarycalendar.com/event/copy-preschool-storytime-11606",
-  "source": "Prescott Public Library",
-  "category": "Library",
-  "description": "New day, same great Storytime! Foster your child’s love of books, learning, and the library with stories, songs, and activities for children (ages 3-5) and their grownups. Siblings are always…"
- },
- {
   "id": "e77ba5bba7",
   "title": "Enrichment Hangout: The D Group",
   "date": "2026-12-17",
@@ -58,6 +22,18 @@
   "source": "Prescott Public Library",
   "category": "Government",
   "description": "TMG meetings"
+ },
+ {
+  "id": "69dd8f5cf3",
+  "title": "Cookie House Decorating for Kids",
+  "date": "2026-12-17",
+  "end_date": null,
+  "time": "4:00 PM – 5:00 PM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/cookie-house-decorating-kids-13949",
+  "source": "Prescott Public Library",
+  "category": "Community",
+  "description": "Decorate graham cracker houses at the 19th annual Cookie House Decorating event! For children of all ages. Seating is limited, so make your group's reservation today. One adult \"helper\" per child…"
  },
  {
   "id": "b671c2b8f1",
