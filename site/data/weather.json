@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-17T21:02-07:00",
+ "updated": "2026-12-18T00:25-07:00",
  "periods": [
   {
-   "name": "Tonight",
+   "name": "Overnight",
    "temp": 26,
    "unit": "F",
    "short": "Clear",
@@ -62,7 +62,7 @@
    "temp": 50,
    "unit": "F",
    "short": "Rain And Snow Showers Likely",
-   "wind": "SW 16 to 21 mph",
+   "wind": "SW 16 to 22 mph",
    "isDaytime": true
   }
  ]
