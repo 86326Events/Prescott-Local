@@ -1,41 +1,5 @@
 [
  {
-  "id": "e77ba5bba7",
-  "title": "Enrichment Hangout: The D Group",
-  "date": "2026-12-17",
-  "end_date": null,
-  "time": "2:00 PM – 4:30 PM",
-  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
-  "url": "https://prescottpl.librarycalendar.com/event/enrichment-hangout-d-group-13307",
-  "source": "Prescott Public Library",
-  "category": "Government",
-  "description": "Dharma Ponderers meeting"
- },
- {
-  "id": "62eea8eacb",
-  "title": "Transcendental Meditation Group",
-  "date": "2026-12-17",
-  "end_date": null,
-  "time": "3:30 PM – 4:30 PM",
-  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
-  "url": "https://prescottpl.librarycalendar.com/event/transcendental-meditation-group-13744",
-  "source": "Prescott Public Library",
-  "category": "Government",
-  "description": "TMG meetings"
- },
- {
-  "id": "69dd8f5cf3",
-  "title": "Cookie House Decorating for Kids",
-  "date": "2026-12-17",
-  "end_date": null,
-  "time": "4:00 PM – 5:00 PM",
-  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
-  "url": "https://prescottpl.librarycalendar.com/event/cookie-house-decorating-kids-13949",
-  "source": "Prescott Public Library",
-  "category": "Community",
-  "description": "Decorate graham cracker houses at the 19th annual Cookie House Decorating event! For children of all ages. Seating is limited, so make your group's reservation today. One adult \"helper\" per child…"
- },
- {
   "id": "b671c2b8f1",
   "title": "Bible Study with Rev. John Parmelee",
   "date": "2026-12-17",
@@ -46,6 +10,18 @@
   "source": "Prescott Public Library",
   "category": "Community",
   "description": "Bible study"
+ },
+ {
+  "id": "69dd8f5cf3",
+  "title": "Cookie House Decorating for Kids",
+  "date": "2026-12-17",
+  "end_date": null,
+  "time": "6:00 PM – 7:00 PM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/cookie-house-decorating-kids-13950",
+  "source": "Prescott Public Library",
+  "category": "Community",
+  "description": "Decorate graham cracker houses at the 19th annual Cookie House Decorating event! For children of all ages. Seating is limited, so make your group's reservation today. One adult \"helper\" per child…"
  },
  {
   "id": "4e23d953c8",
@@ -778,6 +754,18 @@
   "source": "Prescott Public Library",
   "category": "Library",
   "description": "Toddler Storytime will last about 25 minutes, but you are invited to stay and play and connect with other families."
+ },
+ {
+  "id": "449c1d1786",
+  "title": "Estate Planning/567 Workshops",
+  "date": "2027-01-13",
+  "end_date": null,
+  "time": "12:00 PM – 2:30 PM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/estate-planning567-workshops-14681",
+  "source": "Prescott Public Library",
+  "category": "Community",
+  "description": "Free and open to the public educational seminar on Estate Planning."
  },
  {
   "id": "e46575ed9d",
