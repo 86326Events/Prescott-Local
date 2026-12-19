@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-18T20:56-07:00",
+ "updated": "2026-12-19T00:10-07:00",
  "periods": [
   {
-   "name": "Tonight",
+   "name": "Overnight",
    "temp": 31,
    "unit": "F",
    "short": "Clear",
-   "wind": "W 2 mph",
+   "wind": "S 5 mph",
    "isDaytime": false
   },
   {
@@ -14,7 +14,7 @@
    "temp": 64,
    "unit": "F",
    "short": "Sunny",
-   "wind": "N 3 mph",
+   "wind": "NE 1 to 5 mph",
    "isDaytime": true
   },
   {
@@ -22,47 +22,47 @@
    "temp": 35,
    "unit": "F",
    "short": "Clear",
-   "wind": "E 1 mph",
+   "wind": "S 5 mph",
    "isDaytime": false
   },
   {
    "name": "Sunday",
-   "temp": 65,
+   "temp": 66,
    "unit": "F",
    "short": "Sunny",
-   "wind": "S 0 to 10 mph",
+   "wind": "S 2 to 10 mph",
    "isDaytime": true
   },
   {
    "name": "Sunday Night",
-   "temp": 37,
+   "temp": 36,
    "unit": "F",
    "short": "Mostly Clear",
-   "wind": "S 9 to 18 mph",
+   "wind": "S 8 to 14 mph",
    "isDaytime": false
   },
   {
    "name": "Monday",
-   "temp": 51,
+   "temp": 50,
    "unit": "F",
-   "short": "Rain Showers Likely",
-   "wind": "SW 18 to 23 mph",
+   "short": "Chance Rain Showers then Rain And Snow Showers Likely",
+   "wind": "SW 15 to 23 mph",
    "isDaytime": true
   },
   {
    "name": "Monday Night",
    "temp": 23,
    "unit": "F",
-   "short": "Rain And Snow Showers Likely",
-   "wind": "W 12 to 20 mph",
+   "short": "Rain And Snow Showers Likely then Partly Cloudy",
+   "wind": "W 12 to 22 mph",
    "isDaytime": false
   },
   {
    "name": "Tuesday",
-   "temp": 38,
+   "temp": 37,
    "unit": "F",
    "short": "Sunny",
-   "wind": "NW 18 to 25 mph",
+   "wind": "NW 16 to 23 mph",
    "isDaytime": true
   }
  ]
