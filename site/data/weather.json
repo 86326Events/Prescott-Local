@@ -1,14 +1,6 @@
 {
- "updated": "2026-12-18T14:51-07:00",
+ "updated": "2026-12-18T18:19-07:00",
  "periods": [
-  {
-   "name": "This Afternoon",
-   "temp": 59,
-   "unit": "F",
-   "short": "Sunny",
-   "wind": "NE 3 mph",
-   "isDaytime": true
-  },
   {
    "name": "Tonight",
    "temp": 31,
@@ -64,6 +56,14 @@
    "short": "Rain And Snow Showers Likely",
    "wind": "W 12 to 20 mph",
    "isDaytime": false
+  },
+  {
+   "name": "Tuesday",
+   "temp": 38,
+   "unit": "F",
+   "short": "Sunny",
+   "wind": "NW 18 to 25 mph",
+   "isDaytime": true
   }
  ]
 }
