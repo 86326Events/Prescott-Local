@@ -1,47 +1,47 @@
 {
- "updated": "2026-12-20T00:15-07:00",
+ "updated": "2026-12-20T02:51-07:00",
  "sources": {
   "news:City of Prescott": {
    "ok": false,
    "count": 0,
    "error": "403 Client Error: Forbidden for url: https://prescott-az.gov/news-and-updates/",
-   "at": "2026-12-20T00:15-07:00"
+   "at": "2026-12-20T02:51-07:00"
   },
   "news:Daily Courier": {
    "ok": false,
    "count": 0,
    "error": "429 Client Error: Too Many Requests for url: https://www.dcourier.com/search/?f=rss&t=article&c=news&l=25&s=start_time&sd=desc",
-   "at": "2026-12-20T00:15-07:00"
+   "at": "2026-12-20T02:51-07:00"
   },
   "news:Patch Prescott": {
    "ok": false,
    "count": 0,
    "error": "404 Client Error: Not Found for url: https://patch.com/arizona/prescott-az/rss",
-   "at": "2026-12-20T00:15-07:00"
+   "at": "2026-12-20T02:51-07:00"
   },
   "alerts:NWS": {
    "ok": true,
    "count": 0,
    "error": "",
-   "at": "2026-12-20T00:15-07:00"
+   "at": "2026-12-20T02:51-07:00"
   },
   "weather:NWS": {
    "ok": true,
    "count": 8,
    "error": "",
-   "at": "2026-12-20T00:15-07:00"
+   "at": "2026-12-20T02:51-07:00"
   },
   "submissions:GitHub": {
    "ok": true,
    "count": 0,
    "error": "",
-   "at": "2026-12-20T00:15-07:00"
+   "at": "2026-12-20T02:51-07:00"
   },
   "events:Prescott Public Library:ics:dar.com/events/feed/ical": {
    "ok": true,
    "count": 404,
    "error": "",
-   "at": "2026-12-20T00:15-07:00"
+   "at": "2026-12-20T02:51-07:00"
   },
   "places:OpenStreetMap": {
    "ok": true,
@@ -59,31 +59,31 @@
    "ok": false,
    "count": 0,
    "error": "404 Client Error: Not Found for url: https://pvtrib.com/feed/",
-   "at": "2026-12-20T00:15-07:00"
+   "at": "2026-12-20T02:51-07:00"
   },
   "news:Patch Chino Valley": {
    "ok": false,
    "count": 0,
    "error": "404 Client Error: Not Found for url: https://patch.com/arizona/chino-valley-az/rss",
-   "at": "2026-12-20T00:15-07:00"
+   "at": "2026-12-20T02:51-07:00"
   },
   "news:Patch Prescott Valley": {
    "ok": false,
    "count": 0,
    "error": "404 Client Error: Not Found for url: https://patch.com/arizona/prescottvalley/rss",
-   "at": "2026-12-20T00:15-07:00"
+   "at": "2026-12-20T02:51-07:00"
   },
   "news:Yavapai County District 5": {
    "ok": true,
    "count": 3,
    "error": "",
-   "at": "2026-12-20T00:15-07:00"
+   "at": "2026-12-20T02:51-07:00"
   },
   "news:Town of Prescott Valley": {
    "ok": true,
    "count": 20,
    "error": "",
-   "at": "2026-12-20T00:15-07:00"
+   "at": "2026-12-20T02:51-07:00"
   },
   "events:Town of Prescott Valley:ics:6,22,34,24&feed=calendar": {
    "ok": false,
