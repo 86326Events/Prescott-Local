@@ -4138,5 +4138,29 @@
   "source": "Prescott Public Library",
   "category": "Library",
   "description": "Toddler Storytime will last about 25 minutes, but you are invited to stay and play and connect with other families."
+ },
+ {
+  "id": "7039816ac2",
+  "title": "Genealogy Virtual Mentor Session",
+  "date": "2027-06-17",
+  "end_date": null,
+  "time": "10:00 AM – 11:00 AM",
+  "location": "US",
+  "url": "https://prescottpl.librarycalendar.com/event/genealogy-virtual-mentor-session-600",
+  "source": "Prescott Public Library",
+  "category": "Community",
+  "description": ""
+ },
+ {
+  "id": "9b6269d9c1",
+  "title": "Preschool Storytime",
+  "date": "2027-06-17",
+  "end_date": null,
+  "time": "10:00 AM – 10:30 AM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/copy-preschool-storytime-11632",
+  "source": "Prescott Public Library",
+  "category": "Library",
+  "description": "Foster your child’s love of books, learning, and the library with stories, songs, and activities for children (ages 3-5) and their grownups. Siblings are always welcome. Preschool Storytime will last…"
  }
 ]
