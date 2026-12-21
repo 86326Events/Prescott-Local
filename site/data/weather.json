@@ -1,28 +1,28 @@
 {
- "updated": "2026-12-21T09:02-07:00",
+ "updated": "2026-12-21T12:07-07:00",
  "periods": [
   {
-   "name": "Today",
+   "name": "This Afternoon",
    "temp": 53,
    "unit": "F",
-   "short": "Mostly Sunny then Rain Showers Likely",
-   "wind": "SW 23 mph",
+   "short": "Rain Showers Likely",
+   "wind": "SW 22 mph",
    "isDaytime": true
   },
   {
    "name": "Tonight",
-   "temp": 24,
+   "temp": 26,
    "unit": "F",
-   "short": "Rain And Snow Showers Likely then Mostly Clear",
-   "wind": "SW 12 to 21 mph",
+   "short": "Rain And Snow Showers Likely",
+   "wind": "SW 9 to 21 mph",
    "isDaytime": false
   },
   {
    "name": "Tuesday",
-   "temp": 39,
+   "temp": 38,
    "unit": "F",
    "short": "Sunny",
-   "wind": "NW 13 to 22 mph",
+   "wind": "NW 12 to 22 mph",
    "isDaytime": true
   },
   {
@@ -30,23 +30,23 @@
    "temp": 17,
    "unit": "F",
    "short": "Clear",
-   "wind": "NW 12 to 18 mph",
+   "wind": "NW 10 to 18 mph",
    "isDaytime": false
   },
   {
    "name": "Wednesday",
-   "temp": 37,
+   "temp": 36,
    "unit": "F",
    "short": "Sunny",
-   "wind": "N 17 mph",
+   "wind": "N 13 to 18 mph",
    "isDaytime": true
   },
   {
    "name": "Wednesday Night",
-   "temp": 17,
+   "temp": 16,
    "unit": "F",
    "short": "Clear",
-   "wind": "N 7 to 15 mph",
+   "wind": "N 2 to 12 mph",
    "isDaytime": false
   },
   {
@@ -54,15 +54,15 @@
    "temp": 47,
    "unit": "F",
    "short": "Sunny",
-   "wind": "N 1 to 6 mph",
+   "wind": "NW 3 mph",
    "isDaytime": true
   },
   {
    "name": "Thursday Night",
-   "temp": 24,
+   "temp": 25,
    "unit": "F",
-   "short": "Partly Cloudy",
-   "wind": "S 1 mph",
+   "short": "Mostly Clear",
+   "wind": "SW 1 mph",
    "isDaytime": false
   }
  ]

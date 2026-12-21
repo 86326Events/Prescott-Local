@@ -1,17 +1,5 @@
 [
  {
-  "id": "962c147962",
-  "title": "Bereavement Support Group",
-  "date": "2026-12-21",
-  "end_date": null,
-  "time": "10:30 AM – 11:30 AM",
-  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
-  "url": "https://prescottpl.librarycalendar.com/event/bereavement-support-group-13681",
-  "source": "Prescott Public Library",
-  "category": "Community",
-  "description": "If anyone is struggling with grief, this is a group to support your journey."
- },
- {
   "id": "679b7a96c7",
   "title": "Prescott Writers: Open Mic Night",
   "date": "2026-12-22",
@@ -142,6 +130,18 @@
   "source": "Prescott Public Library",
   "category": "Community",
   "description": "Drop-in to the weekly Casual Chess program, where adult and teen players of all levels are welcome. Whether you’re brand new to the game, a casual player, or an advanced competitor, Casual Chess…"
+ },
+ {
+  "id": "7fa4f8bcf6",
+  "title": "Death Cafe",
+  "date": "2026-12-27",
+  "end_date": null,
+  "time": "2:00 PM – 4:00 PM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/death-cafe-14779",
+  "source": "Prescott Public Library",
+  "category": "Community",
+  "description": "At a Death Cafe people, often strangers, gather to eat cake, drink tea and discuss death. Our objective is 'to increase awareness of death with a view to helping people make the most of their…"
  },
  {
   "id": "97a8706b3c",
@@ -766,6 +766,18 @@
   "source": "Prescott Public Library",
   "category": "Community",
   "description": "In this workshop, participants will learn how to create and log in to a Google account, with a focus on using Gmail. A Google account comes with a Gmail address and free access to Google Docs for…"
+ },
+ {
+  "id": "873102c040",
+  "title": "Yavapai Trails Association Board Meeting",
+  "date": "2027-01-14",
+  "end_date": null,
+  "time": "3:00 PM – 5:00 PM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/yavapai-trails-association-board-meeting-14787",
+  "source": "Prescott Public Library",
+  "category": "Government",
+  "description": "Regular board meeting"
  },
  {
   "id": "e10ca4bb67",
@@ -1800,6 +1812,18 @@
   "description": "Dharma Ponderers meeting"
  },
  {
+  "id": "d38cadc41c",
+  "title": "Yavapai Trails Association Board Meeting",
+  "date": "2027-02-11",
+  "end_date": null,
+  "time": "3:00 PM – 5:00 PM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/yavapai-trails-association-board-meeting-14788",
+  "source": "Prescott Public Library",
+  "category": "Government",
+  "description": "regular board meeting"
+ },
+ {
   "id": "fec076a9ca",
   "title": "Transcendental Meditation Group",
   "date": "2027-02-11",
@@ -2544,6 +2568,18 @@
   "description": "Dharma Ponderers meeting"
  },
  {
+  "id": "d5f061f725",
+  "title": "Yavapai Trails Association Board Meeting",
+  "date": "2027-03-11",
+  "end_date": null,
+  "time": "3:00 PM – 5:00 PM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/yavapai-trails-association-board-meeting-14789",
+  "source": "Prescott Public Library",
+  "category": "Government",
+  "description": "regular board meeting"
+ },
+ {
   "id": "a547d6bd84",
   "title": "Transcendental Meditation Group",
   "date": "2027-03-11",
@@ -3190,6 +3226,18 @@
   "source": "Prescott Public Library",
   "category": "Government",
   "description": "Dharma Ponderers meeting"
+ },
+ {
+  "id": "decedd70b9",
+  "title": "Yavapai Trails Association Board Meeting",
+  "date": "2027-04-08",
+  "end_date": null,
+  "time": "3:00 PM – 5:00 PM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/yavapai-trails-association-board-meeting-14790",
+  "source": "Prescott Public Library",
+  "category": "Government",
+  "description": "Regular board meeting"
  },
  {
   "id": "264806710a",
