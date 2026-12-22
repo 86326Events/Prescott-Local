@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-21T21:06-07:00",
+ "updated": "2026-12-22T00:29-07:00",
  "periods": [
   {
-   "name": "Tonight",
+   "name": "Overnight",
    "temp": 26,
    "unit": "F",
-   "short": "Rain And Snow Showers Likely",
-   "wind": "SW 9 to 21 mph",
+   "short": "Chance Snow Showers",
+   "wind": "W 10 mph",
    "isDaytime": false
   },
   {
    "name": "Tuesday",
-   "temp": 38,
+   "temp": 40,
    "unit": "F",
    "short": "Sunny",
-   "wind": "NW 12 to 22 mph",
+   "wind": "NW 9 to 20 mph",
    "isDaytime": true
   },
   {
@@ -22,7 +22,7 @@
    "temp": 17,
    "unit": "F",
    "short": "Clear",
-   "wind": "NW 10 to 18 mph",
+   "wind": "NW 13 to 18 mph",
    "isDaytime": false
   },
   {
@@ -30,12 +30,12 @@
    "temp": 36,
    "unit": "F",
    "short": "Sunny",
-   "wind": "N 13 to 18 mph",
+   "wind": "N 12 to 20 mph",
    "isDaytime": true
   },
   {
    "name": "Wednesday Night",
-   "temp": 16,
+   "temp": 17,
    "unit": "F",
    "short": "Clear",
    "wind": "N 2 to 12 mph",
@@ -54,15 +54,15 @@
    "temp": 25,
    "unit": "F",
    "short": "Mostly Clear",
-   "wind": "SW 1 mph",
+   "wind": "S 1 mph",
    "isDaytime": false
   },
   {
    "name": "Christmas Day",
-   "temp": 53,
+   "temp": 54,
    "unit": "F",
    "short": "Sunny",
-   "wind": "W 0 to 6 mph",
+   "wind": "SW 0 to 7 mph",
    "isDaytime": true
   }
  ]
