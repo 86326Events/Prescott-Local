@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-23T06:54-07:00",
+ "updated": "2026-12-23T09:02-07:00",
  "periods": [
   {
    "name": "Today",
    "temp": 34,
    "unit": "F",
    "short": "Sunny",
-   "wind": "N 12 to 17 mph",
+   "wind": "N 13 to 17 mph",
    "isDaytime": true
   },
   {
