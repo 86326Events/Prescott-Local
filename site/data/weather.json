@@ -1,52 +1,52 @@
 {
- "updated": "2026-12-24T09:02-07:00",
+ "updated": "2026-12-24T12:06-07:00",
  "periods": [
   {
-   "name": "Today",
+   "name": "This Afternoon",
    "temp": 48,
    "unit": "F",
    "short": "Sunny",
-   "wind": "NW 5 mph",
+   "wind": "N 5 mph",
    "isDaytime": true
   },
   {
    "name": "Tonight",
-   "temp": 22,
+   "temp": 26,
    "unit": "F",
    "short": "Mostly Cloudy",
-   "wind": "S 6 mph",
+   "wind": "S 3 mph",
    "isDaytime": false
   },
   {
    "name": "Christmas Day",
-   "temp": 54,
+   "temp": 55,
    "unit": "F",
-   "short": "Sunny",
-   "wind": "SW 3 to 12 mph",
+   "short": "Mostly Sunny",
+   "wind": "SW 3 to 10 mph",
    "isDaytime": true
   },
   {
    "name": "Friday Night",
-   "temp": 24,
+   "temp": 26,
    "unit": "F",
    "short": "Clear",
-   "wind": "NW 7 mph",
+   "wind": "SW 3 to 7 mph",
    "isDaytime": false
   },
   {
    "name": "Saturday",
-   "temp": 56,
+   "temp": 57,
    "unit": "F",
    "short": "Sunny",
-   "wind": "NE 5 mph",
+   "wind": "E 5 mph",
    "isDaytime": true
   },
   {
    "name": "Saturday Night",
-   "temp": 29,
+   "temp": 28,
    "unit": "F",
    "short": "Clear",
-   "wind": "E 5 mph",
+   "wind": "SE 2 to 6 mph",
    "isDaytime": false
   },
   {
@@ -54,15 +54,15 @@
    "temp": 57,
    "unit": "F",
    "short": "Sunny",
-   "wind": "N 3 to 7 mph",
+   "wind": "NE 2 to 8 mph",
    "isDaytime": true
   },
   {
    "name": "Sunday Night",
-   "temp": 28,
+   "temp": 30,
    "unit": "F",
    "short": "Clear",
-   "wind": "NE 8 mph",
+   "wind": "NE 5 to 8 mph",
    "isDaytime": false
   }
  ]
