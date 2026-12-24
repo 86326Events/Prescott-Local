@@ -1,5 +1,108 @@
 [
  {
+  "date": "2026-12-24",
+  "subject": "Prescott Local · Thursday, Dec 24",
+  "weather": "Today: 48°F, Sunny.",
+  "alerts": [],
+  "news": [
+   {
+    "title": "Big news for the 86327 ZIP Code!",
+    "url": "https://www.prescottvalley-az.gov/news_detail_T20_R506.php",
+    "source": "Town of Prescott Valley",
+    "summary": ""
+   },
+   {
+    "title": "Potential winter weather – Street Operations update",
+    "url": "https://www.dcourier.com/news/potential-winter-weather-street-operations-update/article_4522951c-9ffe-4ecb-beb7-d093875242ad.html",
+    "source": "Daily Courier",
+    "summary": "The City of Prescott’s Street Operations team is monitoring the possibility of winter weather moving into the area beginning around mid-day Monday."
+   },
+   {
+    "title": "Split commission approves APS rate increase; Yavapai County bills rise Jan. 1",
+    "url": "https://www.dcourier.com/news/split-commission-approves-aps-rate-increase-yavapai-county-bills-rise-jan-1/article_b65aeab5-101b-4d2b-9d96-12a55e3f5a9a.html",
+    "source": "Daily Courier",
+    "summary": "The Arizona Corporation Commission voted 3-2 late Thursday to approve a rate increase for Arizona Public Service that the utility says amounts to roughly 9% of its total retail revenue, pushing up electricity costs for…"
+   },
+   {
+    "title": "Dewey? Don't we? Dewey-Humboldt council postpones basics, focuses on censure and Old Black Canyon",
+    "url": "https://www.dcourier.com/news/dewey-dont-we-dewey-humboldt-council-postpones-basics-focuses-on-censure-and-old-black-canyon/article_23e626fa-1415-452a-86c7-47cef5ae1c66.html",
+    "source": "Daily Courier",
+    "summary": "Dewey-Humboldt’s council once again postponed decisions on basic operations at its meeting on Tuesday, Dec. 15. The council put off appointing a chief financial officer, discussion of hiring a town manager, extending a…"
+   },
+   {
+    "title": "An hour with Prescott’s Public Works Director Gwen Rowitsch",
+    "url": "https://www.dcourier.com/news/an-hour-with-prescott-s-public-works-director-gwen-rowitsch/article_cab3899f-e169-4fed-a6b9-0ee1309c148f.html",
+    "source": "Daily Courier",
+    "summary": "Public Works Director Gwen Rowitsch grapples daily with one major question — how best to spend the over $150 million allotted to her yearly to improve the City of Prescott."
+   },
+   {
+    "title": "Free Electronic Disposal",
+    "url": "https://www.prescottvalley-az.gov/news_detail_T20_R758.php",
+    "source": "Town of Prescott Valley",
+    "summary": ""
+   }
+  ],
+  "events": [
+   {
+    "title": "Book-A-Librarian: Tech Help",
+    "date": "2026-12-24",
+    "time": "10:00 AM – 10:30 AM",
+    "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+    "url": "https://prescottpl.librarycalendar.com/event/book-librarian-tech-help-9244"
+   },
+   {
+    "title": "Preschool Storytime",
+    "date": "2026-12-24",
+    "time": "10:00 AM – 10:30 AM",
+    "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+    "url": "https://prescottpl.librarycalendar.com/event/copy-preschool-storytime-11607"
+   },
+   {
+    "title": "Enrichment Hangout: The D Group",
+    "date": "2026-12-24",
+    "time": "2:00 PM – 4:30 PM",
+    "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+    "url": "https://prescottpl.librarycalendar.com/event/enrichment-hangout-d-group-13308"
+   },
+   {
+    "title": "Christmas Eve",
+    "date": "2026-12-24",
+    "time": "5:00 PM – 8:00 PM",
+    "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+    "url": "https://prescottpl.librarycalendar.com/event/christmas-eve-6407"
+   },
+   {
+    "title": "Christmas Day",
+    "date": "2026-12-25",
+    "time": "12:00 AM",
+    "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+    "url": "https://prescottpl.librarycalendar.com/event/christmas-day-6386"
+   },
+   {
+    "title": "Casual Chess",
+    "date": "2026-12-26",
+    "time": "12:00 PM – 3:00 PM",
+    "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+    "url": "https://prescottpl.librarycalendar.com/event/saturday-chess-10234"
+   },
+   {
+    "title": "Death Cafe",
+    "date": "2026-12-27",
+    "time": "2:00 PM – 4:00 PM",
+    "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+    "url": "https://prescottpl.librarycalendar.com/event/death-cafe-14779"
+   },
+   {
+    "title": "Baby and Me Storytime",
+    "date": "2026-12-30",
+    "time": "10:00 AM – 10:30 AM",
+    "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+    "url": "https://prescottpl.librarycalendar.com/event/baby-and-me-storytime-11755"
+   }
+  ],
+  "markdown": "Good morning, Prescott. Here is what is happening for Thursday, December 24.\n\n**Weather.** Today: 48°F, Sunny.\n\n## In the news\n- [Big news for the 86327 ZIP Code!](https://www.prescottvalley-az.gov/news_detail_T20_R506.php) (Town of Prescott Valley)\n- [Potential winter weather – Street Operations update](https://www.dcourier.com/news/potential-winter-weather-street-operations-update/article_4522951c-9ffe-4ecb-beb7-d093875242ad.html) (Daily Courier)\n- [Split commission approves APS rate increase; Yavapai County bills rise Jan. 1](https://www.dcourier.com/news/split-commission-approves-aps-rate-increase-yavapai-county-bills-rise-jan-1/article_b65aeab5-101b-4d2b-9d96-12a55e3f5a9a.html) (Daily Courier)\n- [Dewey? Don't we? Dewey-Humboldt council postpones basics, focuses on censure and Old Black Canyon](https://www.dcourier.com/news/dewey-dont-we-dewey-humboldt-council-postpones-basics-focuses-on-censure-and-old-black-canyon/article_23e626fa-1415-452a-86c7-47cef5ae1c66.html) (Daily Courier)\n- [An hour with Prescott’s Public Works Director Gwen Rowitsch](https://www.dcourier.com/news/an-hour-with-prescott-s-public-works-director-gwen-rowitsch/article_cab3899f-e169-4fed-a6b9-0ee1309c148f.html) (Daily Courier)\n- [Free Electronic Disposal](https://www.prescottvalley-az.gov/news_detail_T20_R758.php) (Town of Prescott Valley)\n\n## This week\n- **Thu Dec 24** [Book-A-Librarian: Tech Help](https://prescottpl.librarycalendar.com/event/book-librarian-tech-help-9244) · 10:00 AM – 10:30 AM · 215 E Goodwin St, Prescott, AZ, 86303, US\n- **Thu Dec 24** [Preschool Storytime](https://prescottpl.librarycalendar.com/event/copy-preschool-storytime-11607) · 10:00 AM – 10:30 AM · 215 E Goodwin St, Prescott, AZ, 86303, US\n- **Thu Dec 24** [Enrichment Hangout: The D Group](https://prescottpl.librarycalendar.com/event/enrichment-hangout-d-group-13308) · 2:00 PM – 4:30 PM · 215 E Goodwin St, Prescott, AZ, 86303, US\n- **Thu Dec 24** [Christmas Eve](https://prescottpl.librarycalendar.com/event/christmas-eve-6407) · 5:00 PM – 8:00 PM · 215 E Goodwin St, Prescott, AZ, 86303, US\n- **Fri Dec 25** [Christmas Day](https://prescottpl.librarycalendar.com/event/christmas-day-6386) · 12:00 AM · 215 E Goodwin St, Prescott, AZ, 86303, US\n- **Sat Dec 26** [Casual Chess](https://prescottpl.librarycalendar.com/event/saturday-chess-10234) · 12:00 PM – 3:00 PM · 215 E Goodwin St, Prescott, AZ, 86303, US\n- **Sun Dec 27** [Death Cafe](https://prescottpl.librarycalendar.com/event/death-cafe-14779) · 2:00 PM – 4:00 PM · 215 E Goodwin St, Prescott, AZ, 86303, US\n- **Wed Dec 30** [Baby and Me Storytime](https://prescottpl.librarycalendar.com/event/baby-and-me-storytime-11755) · 10:00 AM – 10:30 AM · 215 E Goodwin St, Prescott, AZ, 86303, US\n\nKnow of an event or a business we are missing? Submit it on the site and it will show up in the next issue."
+ },
+ {
   "date": "2026-12-23",
   "subject": "Prescott Local · Wednesday, Dec 23",
   "weather": "Today: 34°F, Sunny.",
