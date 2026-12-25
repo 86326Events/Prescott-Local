@@ -1,5 +1,108 @@
 [
  {
+  "date": "2026-12-25",
+  "subject": "Prescott Local · Friday, Dec 25",
+  "weather": "Christmas Day: 55°F, Mostly Sunny.",
+  "alerts": [],
+  "news": [
+   {
+    "title": "Dr. Pierre Tibi named 2026 Physician of the Year",
+    "url": "https://www.dcourier.com/news/dr-pierre-tibi-named-2026-physician-of-the-year/article_38592875-883f-476a-8063-0a284e476c2f.html",
+    "source": "Daily Courier",
+    "summary": "Dr. Pierre Tibi, MD has been named the 2026 Physician of The Year by Dignity Health Yavapai Regional Medical Center (YRMC)."
+   },
+   {
+    "title": "88-year-old train set still delights viewers",
+    "url": "https://www.dcourier.com/news/88-year-old-train-set-still-delights-viewers/article_e7757d0f-37cb-4cbe-a141-f5859f67ef68.html",
+    "source": "Daily Courier",
+    "summary": "An annual display at the Alta Vista Retirement Community in Prescott has turned out to be a memory jogger, a morale booster and by now a beloved Christmas tradition."
+   },
+   {
+    "title": "A holiday delivery in Prescott",
+    "url": "https://www.dcourier.com/news/a-holiday-delivery-in-prescott/article_dafbd4a9-be70-4640-9046-a311305bc9eb.html",
+    "source": "Daily Courier",
+    "summary": "Meals on Wheels’ food delivery operations are in full swing this holiday week, with volunteers across the Prescott area delivering food, and good tidings, to residents all across the city."
+   },
+   {
+    "title": "How did Prescott become 'Arizona's Christmas City?'",
+    "url": "https://www.dcourier.com/news/how-did-prescott-become-arizonas-christmas-city/article_de93a4c7-f57c-4eec-853b-8a2690b476c5.html",
+    "source": "Daily Courier",
+    "summary": "Residents and visitors alike know that a Prescott Christmas can’t be beat. Indeed, its official designation as “Arizona’s Christmas City” is upheld with pride by those who call it home."
+   },
+   {
+    "title": "Partners for Healthy Students: providing cost-free healthcare for underinsured students",
+    "url": "https://www.dcourier.com/news/partners-for-healthy-students-providing-cost-free-healthcare-for-underinsured-students/article_b8cbf42d-fb61-44a9-b466-57bdcd9bc8ce.html",
+    "source": "Daily Courier",
+    "summary": "Did you know that the Dignity Health Yavapai Regional Medical Center (YRMC) offers cost-free pediatric care services for underinsured students in the Quad Cities and beyond?"
+   },
+   {
+    "title": "Prescott Palette: Tamales for the holidays",
+    "url": "https://www.dcourier.com/news/prescott-palette-tamales-for-the-holidays/article_76b9e20b-2e99-4072-83e1-054e4cf798b6.html",
+    "source": "Daily Courier",
+    "summary": "When it comes to holiday dishes, Turkey, Ham, and Prime Rib top the list. But another culinary creation has been edging these staples out in recent years as tamales continue to become a must have in many homes and…"
+   }
+  ],
+  "events": [
+   {
+    "title": "Casual Chess",
+    "date": "2026-12-26",
+    "time": "12:00 PM – 3:00 PM",
+    "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+    "url": "https://prescottpl.librarycalendar.com/event/saturday-chess-10234"
+   },
+   {
+    "title": "Death Cafe",
+    "date": "2026-12-27",
+    "time": "2:00 PM – 4:00 PM",
+    "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+    "url": "https://prescottpl.librarycalendar.com/event/death-cafe-14779"
+   },
+   {
+    "title": "Baby and Me Storytime",
+    "date": "2026-12-30",
+    "time": "10:00 AM – 10:30 AM",
+    "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+    "url": "https://prescottpl.librarycalendar.com/event/baby-and-me-storytime-11755"
+   },
+   {
+    "title": "Toddler Storytime",
+    "date": "2026-12-30",
+    "time": "11:00 AM – 11:30 AM",
+    "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+    "url": "https://prescottpl.librarycalendar.com/event/toddler-storytime-11680"
+   },
+   {
+    "title": "Men's Support Circle",
+    "date": "2026-12-30",
+    "time": "5:30 PM – 7:00 PM",
+    "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+    "url": "https://prescottpl.librarycalendar.com/event/mens-support-circle-13451"
+   },
+   {
+    "title": "Preschool Storytime",
+    "date": "2026-12-31",
+    "time": "10:00 AM – 10:30 AM",
+    "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+    "url": "https://prescottpl.librarycalendar.com/event/copy-preschool-storytime-11608"
+   },
+   {
+    "title": "Enrichment Hangout: The D Group",
+    "date": "2026-12-31",
+    "time": "2:00 PM – 4:30 PM",
+    "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+    "url": "https://prescottpl.librarycalendar.com/event/enrichment-hangout-d-group-13309"
+   },
+   {
+    "title": "New Year's Eve",
+    "date": "2026-12-31",
+    "time": "5:00 PM – 8:00 PM",
+    "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+    "url": "https://prescottpl.librarycalendar.com/event/new-years-eve-6408"
+   }
+  ],
+  "markdown": "Good morning, Prescott. Here is what is happening for Friday, December 25.\n\n**Weather.** Christmas Day: 55°F, Mostly Sunny.\n\n## In the news\n- [Dr. Pierre Tibi named 2026 Physician of the Year](https://www.dcourier.com/news/dr-pierre-tibi-named-2026-physician-of-the-year/article_38592875-883f-476a-8063-0a284e476c2f.html) (Daily Courier)\n- [88-year-old train set still delights viewers](https://www.dcourier.com/news/88-year-old-train-set-still-delights-viewers/article_e7757d0f-37cb-4cbe-a141-f5859f67ef68.html) (Daily Courier)\n- [A holiday delivery in Prescott](https://www.dcourier.com/news/a-holiday-delivery-in-prescott/article_dafbd4a9-be70-4640-9046-a311305bc9eb.html) (Daily Courier)\n- [How did Prescott become 'Arizona's Christmas City?'](https://www.dcourier.com/news/how-did-prescott-become-arizonas-christmas-city/article_de93a4c7-f57c-4eec-853b-8a2690b476c5.html) (Daily Courier)\n- [Partners for Healthy Students: providing cost-free healthcare for underinsured students](https://www.dcourier.com/news/partners-for-healthy-students-providing-cost-free-healthcare-for-underinsured-students/article_b8cbf42d-fb61-44a9-b466-57bdcd9bc8ce.html) (Daily Courier)\n- [Prescott Palette: Tamales for the holidays](https://www.dcourier.com/news/prescott-palette-tamales-for-the-holidays/article_76b9e20b-2e99-4072-83e1-054e4cf798b6.html) (Daily Courier)\n\n## This week\n- **Sat Dec 26** [Casual Chess](https://prescottpl.librarycalendar.com/event/saturday-chess-10234) · 12:00 PM – 3:00 PM · 215 E Goodwin St, Prescott, AZ, 86303, US\n- **Sun Dec 27** [Death Cafe](https://prescottpl.librarycalendar.com/event/death-cafe-14779) · 2:00 PM – 4:00 PM · 215 E Goodwin St, Prescott, AZ, 86303, US\n- **Wed Dec 30** [Baby and Me Storytime](https://prescottpl.librarycalendar.com/event/baby-and-me-storytime-11755) · 10:00 AM – 10:30 AM · 215 E Goodwin St, Prescott, AZ, 86303, US\n- **Wed Dec 30** [Toddler Storytime](https://prescottpl.librarycalendar.com/event/toddler-storytime-11680) · 11:00 AM – 11:30 AM · 215 E Goodwin St, Prescott, AZ, 86303, US\n- **Wed Dec 30** [Men's Support Circle](https://prescottpl.librarycalendar.com/event/mens-support-circle-13451) · 5:30 PM – 7:00 PM · 215 E Goodwin St, Prescott, AZ, 86303, US\n- **Thu Dec 31** [Preschool Storytime](https://prescottpl.librarycalendar.com/event/copy-preschool-storytime-11608) · 10:00 AM – 10:30 AM · 215 E Goodwin St, Prescott, AZ, 86303, US\n- **Thu Dec 31** [Enrichment Hangout: The D Group](https://prescottpl.librarycalendar.com/event/enrichment-hangout-d-group-13309) · 2:00 PM – 4:30 PM · 215 E Goodwin St, Prescott, AZ, 86303, US\n- **Thu Dec 31** [New Year's Eve](https://prescottpl.librarycalendar.com/event/new-years-eve-6408) · 5:00 PM – 8:00 PM · 215 E Goodwin St, Prescott, AZ, 86303, US\n\nKnow of an event or a business we are missing? Submit it on the site and it will show up in the next issue."
+ },
+ {
   "date": "2026-12-24",
   "subject": "Prescott Local · Thursday, Dec 24",
   "weather": "Today: 48°F, Sunny.",

@@ -1,14 +1,6 @@
 {
- "updated": "2026-12-25T06:11-07:00",
+ "updated": "2026-12-25T06:49-07:00",
  "periods": [
-  {
-   "name": "Overnight",
-   "temp": 27,
-   "unit": "F",
-   "short": "Mostly Cloudy",
-   "wind": "S 3 mph",
-   "isDaytime": false
-  },
   {
    "name": "Christmas Day",
    "temp": 55,
@@ -18,7 +10,7 @@
    "isDaytime": true
   },
   {
-   "name": "Friday Night",
+   "name": "Tonight",
    "temp": 28,
    "unit": "F",
    "short": "Clear",
@@ -64,6 +56,14 @@
    "short": "Mostly Sunny",
    "wind": "E 5 to 9 mph",
    "isDaytime": true
+  },
+  {
+   "name": "Monday Night",
+   "temp": 34,
+   "unit": "F",
+   "short": "Mostly Cloudy",
+   "wind": "SE 10 to 14 mph",
+   "isDaytime": false
   }
  ]
 }
