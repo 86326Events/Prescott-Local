@@ -616,6 +616,19 @@
   "source": "OpenStreetMap"
  },
  {
+  "id": "92ce88c745",
+  "name": "Hope Diabetes Center",
+  "category": "health",
+  "address": "412 Whipple Street, Prescott",
+  "phone": "+1-602-427-5605",
+  "website": "",
+  "hours": "Mo-Fr 08:00-16:00",
+  "description": "",
+  "lat": 34.5574234,
+  "lon": -112.4739491,
+  "source": "OpenStreetMap"
+ },
+ {
   "id": "9d52bc8cd4",
   "name": "Inject SkinCare",
   "category": "health",
@@ -2429,7 +2442,7 @@
   "address": "3040 Highway 69, Prescott",
   "phone": "+1 800-786-1000",
   "website": "https://locations.in-n-out.com/184",
-  "hours": "10:30-01:00",
+  "hours": "Su-Th 10:30-01:00; Fr-Sa 10:30-01:30",
   "description": "",
   "lat": 34.5524859,
   "lon": -112.4092622,
@@ -2589,6 +2602,19 @@
   "description": "",
   "lat": 34.6003906,
   "lon": -112.4566741,
+  "source": "OpenStreetMap"
+ },
+ {
+  "id": "3e3d9141c3",
+  "name": "Mí Tierra Mexicana",
+  "category": "restaurants",
+  "address": "",
+  "phone": "",
+  "website": "",
+  "hours": "",
+  "description": "",
+  "lat": 34.5766085,
+  "lon": -112.3664869,
   "source": "OpenStreetMap"
  },
  {
@@ -3265,6 +3291,19 @@
   "description": "",
   "lat": 34.6167201,
   "lon": -112.449908,
+  "source": "OpenStreetMap"
+ },
+ {
+  "id": "166b52b850",
+  "name": "WZ Asian Bistro & Sushi BAr",
+  "category": "restaurants",
+  "address": "",
+  "phone": "",
+  "website": "",
+  "hours": "",
+  "description": "",
+  "lat": 34.574211,
+  "lon": -112.366193,
   "source": "OpenStreetMap"
  },
  {
@@ -4360,6 +4399,19 @@
   "source": "OpenStreetMap"
  },
  {
+  "id": "a3ee2dfb94",
+  "name": "Buckle",
+  "category": "shopping",
+  "address": "",
+  "phone": "",
+  "website": "",
+  "hours": "",
+  "description": "",
+  "lat": 34.574985,
+  "lon": -112.3629018,
+  "source": "OpenStreetMap"
+ },
+ {
   "id": "053f0780dc",
   "name": "Chevron",
   "category": "shopping",
@@ -4529,6 +4581,19 @@
   "source": "OpenStreetMap"
  },
  {
+  "id": "c5b63197b7",
+  "name": "Kay Jewelers",
+  "category": "shopping",
+  "address": "",
+  "phone": "",
+  "website": "",
+  "hours": "",
+  "description": "",
+  "lat": 34.5748788,
+  "lon": -112.3629841,
+  "source": "OpenStreetMap"
+ },
+ {
   "id": "c4080853ce",
   "name": "Kikkapoo Express",
   "category": "shopping",
@@ -4555,6 +4620,19 @@
   "source": "OpenStreetMap"
  },
  {
+  "id": "8b3c1a6071",
+  "name": "Maurices",
+  "category": "shopping",
+  "address": "",
+  "phone": "",
+  "website": "",
+  "hours": "",
+  "description": "",
+  "lat": 34.5741909,
+  "lon": -112.3650426,
+  "source": "OpenStreetMap"
+ },
+ {
   "id": "067d5ecddc",
   "name": "Maverik",
   "category": "shopping",
@@ -4565,6 +4643,19 @@
   "description": "",
   "lat": 34.5573969,
   "lon": -112.4764606,
+  "source": "OpenStreetMap"
+ },
+ {
+  "id": "4f3ddfeb94",
+  "name": "Men's Wearhouse",
+  "category": "shopping",
+  "address": "",
+  "phone": "",
+  "website": "",
+  "hours": "",
+  "description": "",
+  "lat": 34.5749997,
+  "lon": -112.3657299,
   "source": "OpenStreetMap"
  },
  {
@@ -4633,16 +4724,16 @@
   "source": "OpenStreetMap"
  },
  {
-  "id": "6fc5108c76",
+  "id": "6856e4dc1d",
   "name": "Ross",
   "category": "shopping",
-  "address": "5629 East State Route 69, Prescott Valley",
-  "phone": "+1 928-445-3537",
+  "address": "1931 East State Route 69, Prescott",
+  "phone": "+1 928-445-4604",
   "website": "",
-  "hours": "Mo-Th 09:00-21:30; Fr-Sa 09:00-22:00; Su 09:00-21:00",
+  "hours": "Mo-Th 09:30-20:00; Fr-Sa 09:00-21:30; Su 09:30-20:00",
   "description": "",
-  "lat": 34.5742943,
-  "lon": -112.3643805,
+  "lat": 34.5497103,
+  "lon": -112.4304071,
   "source": "OpenStreetMap"
  },
  {
@@ -4763,7 +4854,7 @@
   "source": "OpenStreetMap"
  },
  {
-  "id": "aa48618326",
+  "id": "6b40edcc6a",
   "name": "TJ Maxx",
   "category": "shopping",
   "address": "",
@@ -4771,8 +4862,8 @@
   "website": "",
   "hours": "",
   "description": "",
-  "lat": 34.5745107,
-  "lon": -112.3634793,
+  "lat": 34.5744894,
+  "lon": -112.3635932,
   "source": "OpenStreetMap"
  },
  {
