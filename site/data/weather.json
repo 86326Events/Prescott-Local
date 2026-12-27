@@ -1,36 +1,36 @@
 {
- "updated": "2026-12-26T21:06-07:00",
+ "updated": "2026-12-27T00:17-07:00",
  "periods": [
   {
-   "name": "Tonight",
+   "name": "Overnight",
    "temp": 27,
    "unit": "F",
    "short": "Clear",
-   "wind": "S 6 mph",
+   "wind": "S 5 mph",
    "isDaytime": false
   },
   {
    "name": "Sunday",
-   "temp": 55,
+   "temp": 54,
    "unit": "F",
    "short": "Sunny",
-   "wind": "W 3 to 10 mph",
+   "wind": "NW 3 to 9 mph",
    "isDaytime": true
   },
   {
    "name": "Sunday Night",
-   "temp": 24,
+   "temp": 25,
    "unit": "F",
    "short": "Clear",
-   "wind": "NE 5 to 9 mph",
+   "wind": "NE 10 mph",
    "isDaytime": false
   },
   {
    "name": "Monday",
    "temp": 57,
    "unit": "F",
-   "short": "Mostly Sunny",
-   "wind": "E 3 to 9 mph",
+   "short": "Sunny",
+   "wind": "E 8 to 16 mph",
    "isDaytime": true
   },
   {
@@ -38,31 +38,31 @@
    "temp": 31,
    "unit": "F",
    "short": "Partly Cloudy",
-   "wind": "SE 13 mph",
+   "wind": "SE 14 to 17 mph",
    "isDaytime": false
   },
   {
    "name": "Tuesday",
-   "temp": 51,
+   "temp": 49,
    "unit": "F",
    "short": "Mostly Sunny",
-   "wind": "S 8 to 12 mph",
+   "wind": "S 10 to 15 mph",
    "isDaytime": true
   },
   {
    "name": "Tuesday Night",
-   "temp": 32,
+   "temp": 30,
    "unit": "F",
-   "short": "Partly Cloudy",
-   "wind": "S 8 mph",
+   "short": "Mostly Cloudy",
+   "wind": "S 6 mph",
    "isDaytime": false
   },
   {
    "name": "Wednesday",
-   "temp": 52,
+   "temp": 51,
    "unit": "F",
-   "short": "Partly Sunny",
-   "wind": "S 7 to 16 mph",
+   "short": "Mostly Sunny",
+   "wind": "S 5 to 13 mph",
    "isDaytime": true
   }
  ]
