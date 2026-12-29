@@ -1,5 +1,108 @@
 [
  {
+  "date": "2026-12-29",
+  "subject": "Prescott Local · Tuesday, Dec 29",
+  "weather": "Today: 51°F, Mostly Sunny.",
+  "alerts": [],
+  "news": [
+   {
+    "title": "Rodeo Roundup: Meet Katie Moore - Prescott Frontier Days new sponsor relations coordinator",
+    "url": "https://www.dcourier.com/news/rodeo-roundup-meet-katie-moore---prescott-frontier-days-new-sponsor-relations-coordinator/article_f2121a9b-0804-4fc7-8204-c5982c568bd4.html",
+    "source": "Daily Courier",
+    "summary": "Prescott Frontier Days — World’s Oldest Rodeo is one of the largest economic engines in the region and would not be possible without the dedication and involvement of our sponsors. Prescott Frontier Days, Inc. welcomes…"
+   },
+   {
+    "title": "Prescott’s Patriot Guard Riders honor Vietnam veteran Howard “Hawk” Holm",
+    "url": "https://www.dcourier.com/news/prescott-s-patriot-guard-riders-honor-vietnam-veteran-howard-hawk-holm/article_a97757c2-de78-4472-8995-969378e9b89b.html",
+    "source": "Daily Courier",
+    "summary": "More than a dozen of Prescott’s Patriot Guard Riders showed up to memorialize Vietnam War veteran Howard Albert \"Hawk\" Holm Monday afternoon."
+   },
+   {
+    "title": "Domestic Violence Incident Promps PVPD SWAT Response",
+    "url": "https://www.prescottvalley-az.gov/news_detail_T20_R766.php",
+    "source": "Town of Prescott Valley",
+    "summary": ""
+   },
+   {
+    "title": "SWAT team deployed to Prescott Valley neighborhood",
+    "url": "https://www.dcourier.com/news/swat-team-deployed-to-prescott-valley-neighborhood/article_9bfd01b8-3623-4af7-ab72-e7fbb74955cb.html",
+    "source": "Daily Courier",
+    "summary": "A man is dead from a self-inflicted gunshot wound following an overnight incident at a home in Prescott Valley that drew police and the SWAT team, Prescott Valley Police reported."
+   },
+   {
+    "title": "Chino Valley man pleads guilty to second-degree murder in fatal DUI crash",
+    "url": "https://www.dcourier.com/news/chino-valley-man-pleads-guilty-to-second-degree-murder-in-fatal-dui-crash/article_1d330d11-2c4c-4ea9-a36d-53115038069c.html",
+    "source": "Daily Courier",
+    "summary": "A 57-year-old Chino Valley man entered a guilty plea on Monday, Dec. 7, admitting to second-degree murder and three additional counts stemming from a fatal June collision, according to the Yavapai County Attorney’s…"
+   },
+   {
+    "title": "An afternoon with Cowboy Dave",
+    "url": "https://www.dcourier.com/news/an-afternoon-with-cowboy-dave/article_de0f2a9e-7328-4d40-85da-58ae233f492d.html",
+    "source": "Daily Courier",
+    "summary": "Downtown Prescott may be growing, but there’s one local who hasn’t changed much since moving here in 1996."
+   }
+  ],
+  "events": [
+   {
+    "title": "Baby and Me Storytime",
+    "date": "2026-12-30",
+    "time": "10:00 AM – 10:30 AM",
+    "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+    "url": "https://prescottpl.librarycalendar.com/event/baby-and-me-storytime-11755"
+   },
+   {
+    "title": "Toddler Storytime",
+    "date": "2026-12-30",
+    "time": "11:00 AM – 11:30 AM",
+    "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+    "url": "https://prescottpl.librarycalendar.com/event/toddler-storytime-11680"
+   },
+   {
+    "title": "Men's Support Circle",
+    "date": "2026-12-30",
+    "time": "5:30 PM – 7:00 PM",
+    "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+    "url": "https://prescottpl.librarycalendar.com/event/mens-support-circle-13451"
+   },
+   {
+    "title": "Preschool Storytime",
+    "date": "2026-12-31",
+    "time": "10:00 AM – 10:30 AM",
+    "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+    "url": "https://prescottpl.librarycalendar.com/event/copy-preschool-storytime-11608"
+   },
+   {
+    "title": "Enrichment Hangout: The D Group",
+    "date": "2026-12-31",
+    "time": "2:00 PM – 4:30 PM",
+    "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+    "url": "https://prescottpl.librarycalendar.com/event/enrichment-hangout-d-group-13309"
+   },
+   {
+    "title": "New Year's Eve",
+    "date": "2026-12-31",
+    "time": "5:00 PM – 8:00 PM",
+    "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+    "url": "https://prescottpl.librarycalendar.com/event/new-years-eve-6408"
+   },
+   {
+    "title": "New Year's Day",
+    "date": "2027-01-01",
+    "time": "12:00 AM",
+    "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+    "url": "https://prescottpl.librarycalendar.com/event/new-years-day-6387"
+   },
+   {
+    "title": "Viewerie: Honoring Martin Luther King Jr. Day - \"I Have a Dream\"",
+    "date": "2027-01-02",
+    "time": "12:00 AM",
+    "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+    "url": "https://prescottpl.librarycalendar.com/event/viewerie-honoring-martin-luther-king-jr-day-i-have-dream-13720"
+   }
+  ],
+  "markdown": "Good morning, Prescott. Here is what is happening for Tuesday, December 29.\n\n**Weather.** Today: 51°F, Mostly Sunny.\n\n## In the news\n- [Rodeo Roundup: Meet Katie Moore - Prescott Frontier Days new sponsor relations coordinator](https://www.dcourier.com/news/rodeo-roundup-meet-katie-moore---prescott-frontier-days-new-sponsor-relations-coordinator/article_f2121a9b-0804-4fc7-8204-c5982c568bd4.html) (Daily Courier)\n- [Prescott’s Patriot Guard Riders honor Vietnam veteran Howard “Hawk” Holm](https://www.dcourier.com/news/prescott-s-patriot-guard-riders-honor-vietnam-veteran-howard-hawk-holm/article_a97757c2-de78-4472-8995-969378e9b89b.html) (Daily Courier)\n- [Domestic Violence Incident Promps PVPD SWAT Response](https://www.prescottvalley-az.gov/news_detail_T20_R766.php) (Town of Prescott Valley)\n- [SWAT team deployed to Prescott Valley neighborhood](https://www.dcourier.com/news/swat-team-deployed-to-prescott-valley-neighborhood/article_9bfd01b8-3623-4af7-ab72-e7fbb74955cb.html) (Daily Courier)\n- [Chino Valley man pleads guilty to second-degree murder in fatal DUI crash](https://www.dcourier.com/news/chino-valley-man-pleads-guilty-to-second-degree-murder-in-fatal-dui-crash/article_1d330d11-2c4c-4ea9-a36d-53115038069c.html) (Daily Courier)\n- [An afternoon with Cowboy Dave](https://www.dcourier.com/news/an-afternoon-with-cowboy-dave/article_de0f2a9e-7328-4d40-85da-58ae233f492d.html) (Daily Courier)\n\n## This week\n- **Wed Dec 30** [Baby and Me Storytime](https://prescottpl.librarycalendar.com/event/baby-and-me-storytime-11755) · 10:00 AM – 10:30 AM · 215 E Goodwin St, Prescott, AZ, 86303, US\n- **Wed Dec 30** [Toddler Storytime](https://prescottpl.librarycalendar.com/event/toddler-storytime-11680) · 11:00 AM – 11:30 AM · 215 E Goodwin St, Prescott, AZ, 86303, US\n- **Wed Dec 30** [Men's Support Circle](https://prescottpl.librarycalendar.com/event/mens-support-circle-13451) · 5:30 PM – 7:00 PM · 215 E Goodwin St, Prescott, AZ, 86303, US\n- **Thu Dec 31** [Preschool Storytime](https://prescottpl.librarycalendar.com/event/copy-preschool-storytime-11608) · 10:00 AM – 10:30 AM · 215 E Goodwin St, Prescott, AZ, 86303, US\n- **Thu Dec 31** [Enrichment Hangout: The D Group](https://prescottpl.librarycalendar.com/event/enrichment-hangout-d-group-13309) · 2:00 PM – 4:30 PM · 215 E Goodwin St, Prescott, AZ, 86303, US\n- **Thu Dec 31** [New Year's Eve](https://prescottpl.librarycalendar.com/event/new-years-eve-6408) · 5:00 PM – 8:00 PM · 215 E Goodwin St, Prescott, AZ, 86303, US\n- **Fri Jan 1** [New Year's Day](https://prescottpl.librarycalendar.com/event/new-years-day-6387) · 12:00 AM · 215 E Goodwin St, Prescott, AZ, 86303, US\n- **Sat Jan 2** [Viewerie: Honoring Martin Luther King Jr. Day - \"I Have a Dream\"](https://prescottpl.librarycalendar.com/event/viewerie-honoring-martin-luther-king-jr-day-i-have-dream-13720) · 12:00 AM · 215 E Goodwin St, Prescott, AZ, 86303, US\n\nKnow of an event or a business we are missing? Submit it on the site and it will show up in the next issue."
+ },
+ {
   "date": "2026-12-28",
   "subject": "Prescott Local · Monday, Dec 28",
   "weather": "Today: 57°F, Mostly Sunny.",
