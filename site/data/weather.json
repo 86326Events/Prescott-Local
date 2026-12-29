@@ -1,14 +1,6 @@
 {
- "updated": "2026-12-28T14:54-07:00",
+ "updated": "2026-12-28T19:06-07:00",
  "periods": [
-  {
-   "name": "This Afternoon",
-   "temp": 57,
-   "unit": "F",
-   "short": "Mostly Cloudy",
-   "wind": "SE 12 mph",
-   "isDaytime": true
-  },
   {
    "name": "Tonight",
    "temp": 34,
@@ -64,6 +56,14 @@
    "short": "Partly Cloudy",
    "wind": "SE 8 to 15 mph",
    "isDaytime": false
+  },
+  {
+   "name": "New Year's Day",
+   "temp": 55,
+   "unit": "F",
+   "short": "Rain Showers Likely",
+   "wind": "SE 17 to 26 mph",
+   "isDaytime": true
   }
  ]
 }
