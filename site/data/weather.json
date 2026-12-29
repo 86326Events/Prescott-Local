@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-29T00:39-07:00",
+ "updated": "2026-12-29T03:07-07:00",
  "periods": [
   {
    "name": "Overnight",
    "temp": 32,
    "unit": "F",
    "short": "Mostly Cloudy",
-   "wind": "SE 12 mph",
+   "wind": "S 10 mph",
    "isDaytime": false
   },
   {
