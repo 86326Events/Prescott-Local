@@ -93,7 +93,22 @@
    "name": "Prescott Public Library",
    "type": "ics",
    "url": "https://prescottpl.librarycalendar.com/events/feed/ical",
-   "link": "https://prescottpl.librarycalendar.com/"
+   "link": "https://prescottpl.librarycalendar.com/",
+   "days": 45
+  },
+  {
+   "name": "Prescott Local Events",
+   "type": "tribe",
+   "url": "https://prescottlocalevents.com/wp-json/tribe/events/v1/events",
+   "link": "https://prescottlocalevents.com/"
+  },
+  {
+   "name": "Sharlot Hall Museum",
+   "type": "tribe",
+   "url": "https://sharlothallmuseum.org/wp-json/tribe/events/v1/events",
+   "link": "https://sharlothallmuseum.org/",
+   "place": "Sharlot Hall Museum, 415 W Gurley St",
+   "category": "Arts & Music"
   }
  ],
  "places": {
