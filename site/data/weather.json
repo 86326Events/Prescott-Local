@@ -1,68 +1,68 @@
 {
- "updated": "2026-12-29T09:03-07:00",
+ "updated": "2026-12-29T12:14-07:00",
  "periods": [
   {
-   "name": "Today",
-   "temp": 51,
+   "name": "This Afternoon",
+   "temp": 52,
    "unit": "F",
-   "short": "Mostly Sunny",
-   "wind": "S 8 to 14 mph",
+   "short": "Sunny",
+   "wind": "S 8 to 12 mph",
    "isDaytime": true
   },
   {
    "name": "Tonight",
-   "temp": 28,
+   "temp": 31,
    "unit": "F",
    "short": "Mostly Cloudy",
-   "wind": "S 6 to 9 mph",
+   "wind": "S 7 mph",
    "isDaytime": false
   },
   {
    "name": "Wednesday",
    "temp": 53,
    "unit": "F",
-   "short": "Mostly Sunny",
-   "wind": "S 6 to 14 mph",
+   "short": "Partly Sunny",
+   "wind": "S 5 to 13 mph",
    "isDaytime": true
   },
   {
    "name": "Wednesday Night",
-   "temp": 30,
+   "temp": 34,
    "unit": "F",
    "short": "Mostly Cloudy",
-   "wind": "SE 6 to 10 mph",
+   "wind": "S 5 to 8 mph",
    "isDaytime": false
   },
   {
    "name": "Thursday",
-   "temp": 52,
+   "temp": 55,
    "unit": "F",
-   "short": "Mostly Sunny",
-   "wind": "SE 6 to 13 mph",
+   "short": "Partly Sunny",
+   "wind": "S 5 to 10 mph",
    "isDaytime": true
   },
   {
    "name": "Thursday Night",
-   "temp": 34,
+   "temp": 33,
    "unit": "F",
    "short": "Partly Cloudy",
-   "wind": "SE 7 to 14 mph",
+   "wind": "SE 6 to 15 mph",
    "isDaytime": false
   },
   {
    "name": "New Year's Day",
-   "temp": 55,
+   "temp": 56,
    "unit": "F",
-   "short": "Mostly Sunny then Rain Showers",
-   "wind": "SE 16 to 25 mph",
+   "short": "Mostly Sunny then Showers And Thunderstorms",
+   "wind": "SE 18 to 29 mph",
    "isDaytime": true
   },
   {
    "name": "Friday Night",
-   "temp": 31,
+   "temp": 33,
    "unit": "F",
    "short": "Showers And Thunderstorms then Rain And Snow Showers",
-   "wind": "S 24 to 28 mph",
+   "wind": "S 23 to 29 mph",
    "isDaytime": false
   }
  ]
