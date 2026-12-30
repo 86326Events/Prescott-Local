@@ -1,14 +1,6 @@
 {
- "updated": "2026-12-29T17:34-07:00",
+ "updated": "2026-12-29T18:24-07:00",
  "periods": [
-  {
-   "name": "This Afternoon",
-   "temp": 52,
-   "unit": "F",
-   "short": "Partly Sunny",
-   "wind": "SW 8 mph",
-   "isDaytime": true
-  },
   {
    "name": "Tonight",
    "temp": 31,
@@ -64,6 +56,14 @@
    "short": "Showers And Thunderstorms then Rain And Snow Showers",
    "wind": "S 23 to 29 mph",
    "isDaytime": false
+  },
+  {
+   "name": "Saturday",
+   "temp": 41,
+   "unit": "F",
+   "short": "Rain And Snow Showers",
+   "wind": "SW 14 to 25 mph",
+   "isDaytime": true
   }
  ]
 }
