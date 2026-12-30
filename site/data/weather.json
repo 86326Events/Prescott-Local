@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T12:12-07:00",
+ "updated": "2026-12-30T14:56-07:00",
  "periods": [
   {
    "name": "This Afternoon",
    "temp": 53,
    "unit": "F",
-   "short": "Mostly Sunny",
+   "short": "Partly Sunny",
    "wind": "S 13 mph",
    "isDaytime": true
   },

@@ -144,6 +144,18 @@
   "description": "Drop-in to the weekly Casual Chess program, where adult and teen players of all levels are welcome. Whether you’re brand new to the game, a casual player, or an advanced competitor, Casual Chess…"
  },
  {
+  "id": "bc4aabe1a5",
+  "title": "2027 Youth Writing Contest Opens Today",
+  "date": "2027-01-04",
+  "end_date": null,
+  "time": "12:00 AM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/2027-youth-writing-contest-opens-today-14872",
+  "source": "Prescott Public Library",
+  "category": "Recreation",
+  "description": "Do you enjoy writing short stories? Put your imagination to work and enter our annual writing contest for Prescott area youth ages 12-17! This year's theme is \"Running Out of Time\" and open to all…"
+ },
+ {
   "id": "9a55045f21",
   "title": "YavButtons Club",
   "date": "2027-01-04",
@@ -2052,6 +2064,18 @@
   "description": "Magic Hour(2006) by Kristin Hannah"
  },
  {
+  "id": "1ca9171063",
+  "title": "A Victorian Afternoon Tea at Sharlot Hall Museum",
+  "date": "2027-02-12",
+  "end_date": null,
+  "time": "2:00 PM – 4:00 PM",
+  "location": "Sharlot Hall Museum, 415 W Gurley St",
+  "url": "https://sharlothallmuseum.org/event/a-victorian-afternoon-tea-at-sharlot-hall-museum/",
+  "source": "Sharlot Hall Museum",
+  "category": "Arts & Music",
+  "description": ""
+ },
+ {
   "id": "manual-jo-koy-comedy-tour-2027-02-12",
   "title": "Jo Koy comedy tour",
   "date": "2027-02-12",
@@ -2144,6 +2168,18 @@
   "location": "Jim and Linda Lee Performing Arts Center, 1100 E Sheldon St",
   "url": "https://www.helloprescott.com/events",
   "source": "Hello Prescott",
+  "category": "Arts & Music",
+  "description": ""
+ },
+ {
+  "id": "e490603699",
+  "title": "Lecture Series: “Prescott’s Mount Vernon’s Ladies Tour”",
+  "date": "2027-03-20",
+  "end_date": null,
+  "time": "2:00 PM – 3:00 PM",
+  "location": "Sharlot Hall Museum, 415 W Gurley St",
+  "url": "https://sharlothallmuseum.org/event/lecture-series-prescotts-mount-vernon-ladies-tour/",
+  "source": "Sharlot Hall Museum",
   "category": "Arts & Music",
   "description": ""
  },
