@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-30T06:54-07:00",
+ "updated": "2026-12-30T09:03-07:00",
  "periods": [
   {
    "name": "Today",
    "temp": 53,
    "unit": "F",
-   "short": "Partly Sunny",
-   "wind": "S 6 to 13 mph",
+   "short": "Mostly Sunny",
+   "wind": "S 7 to 13 mph",
    "isDaytime": true
   },
   {
