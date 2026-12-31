@@ -1,17 +1,5 @@
 [
  {
-  "id": "manual-valley-of-lights-final-night-2026-12-30",
-  "title": "Valley of Lights, final night",
-  "date": "2026-12-30",
-  "end_date": null,
-  "time": "6:00 PM – 9:00 PM",
-  "location": "Fain Park, Prescott Valley",
-  "url": "https://www.prescottinsider.com/valley-of-lights-prescott-valley/",
-  "source": "Prescott Insider",
-  "category": "Family",
-  "description": ""
- },
- {
   "id": "64a2846461",
   "title": "Preschool Storytime",
   "date": "2026-12-31",
@@ -2086,6 +2074,42 @@
   "source": "World's Oldest Rodeo",
   "category": "Community",
   "description": ""
+ },
+ {
+  "id": "75b61a5475",
+  "title": "What If Love Had No Conditions? Discover A Love That Doesn't Have To Be Earned.",
+  "date": "2027-02-13",
+  "end_date": null,
+  "time": "10:00 AM – 11:00 AM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/what-if-love-had-no-conditions-discover-love-doesnt-have-be-earned-14171",
+  "source": "Prescott Public Library",
+  "category": "Community",
+  "description": "Spiritual Discussion"
+ },
+ {
+  "id": "39ef3f4b11",
+  "title": "Casual Chess",
+  "date": "2027-02-13",
+  "end_date": null,
+  "time": "12:00 PM – 3:00 PM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/casual-chess-14514",
+  "source": "Prescott Public Library",
+  "category": "Community",
+  "description": "Drop-in to the weekly Casual Chess program, where adult and teen players of all levels are welcome. Whether you’re brand new to the game, a casual player, or an advanced competitor, Casual Chess…"
+ },
+ {
+  "id": "51aa75e7ca",
+  "title": "An Afternoon of Hope and Restoration: Book Signing",
+  "date": "2027-02-13",
+  "end_date": null,
+  "time": "2:00 PM – 4:00 PM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/afternoon-hope-and-restoration-book-signing-14679",
+  "source": "Prescott Public Library",
+  "category": "Community",
+  "description": "Book signing with Tim Parker."
  },
  {
   "id": "manual-ama-arenacross-2027-02-19",
