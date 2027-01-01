@@ -1,53 +1,5 @@
 [
  {
-  "id": "manual-new-year-s-eve-sobriety-powwow-2026-12-31",
-  "title": "New Year's Eve Sobriety Powwow",
-  "date": "2026-12-31",
-  "end_date": null,
-  "time": "2:00 PM",
-  "location": "Grace Sparkes Activity Center",
-  "url": "https://www.museumofindigenouspeople.org/events-1/new-years-eve-sobriety-powwow",
-  "source": "Museum of Indigenous People",
-  "category": "Community",
-  "description": ""
- },
- {
-  "id": "8e2147a949",
-  "title": "Prescott New Year’s Eve Whiskey Row Boot Drop",
-  "date": "2026-12-31",
-  "end_date": null,
-  "time": "7:00 PM – 11:30 PM",
-  "location": "Downtown Prescott",
-  "url": "https://prescottlocalevents.com/event/prescott-new-years-eve-whiskey-row-boot-drop/",
-  "source": "Prescott Local Events",
-  "category": "Community",
-  "description": ""
- },
- {
-  "id": "e07122c5e5",
-  "title": "Gingerbread Village at Prescott Resort",
-  "date": "2026-12-31",
-  "end_date": "2027-02-02",
-  "time": "",
-  "location": "Prescott Resort & Conference Center, 1500 East State Route 69",
-  "url": "https://prescottlocalevents.com/event/gingerbread-village-at-prescott-resort/",
-  "source": "Prescott Local Events",
-  "category": "Community",
-  "description": ""
- },
- {
-  "id": "c35d50ad27",
-  "title": "New Year's Day",
-  "date": "2027-01-01",
-  "end_date": null,
-  "time": "12:00 AM",
-  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
-  "url": "https://prescottpl.librarycalendar.com/event/new-years-day-6387",
-  "source": "Prescott Public Library",
-  "category": "Community",
-  "description": ""
- },
- {
   "id": "manual-first-day-hike-2027-01-01",
   "title": "First Day Hike",
   "date": "2027-01-01",

@@ -1,5 +1,32 @@
 [
  {
+  "id": "a39f73bf38",
+  "title": "Clarifying the Facts - Monsoon Flooding",
+  "url": "https://www.prescottvalley-az.gov/news_detail_T20_R588.php",
+  "source": "Town of Prescott Valley",
+  "category": "city",
+  "published": "2027-01-01T00:32-07:00",
+  "summary": ""
+ },
+ {
+  "id": "006c00e88d",
+  "title": "YPlan to review electric vehicle charging network",
+  "url": "https://www.dcourier.com/news/yplan-to-review-electric-vehicle-charging-network/article_817046ae-540c-4087-94a2-313fdf3ef2f9.html",
+  "source": "Daily Courier",
+  "category": "local",
+  "published": "2027-01-01T00:15-07:00",
+  "summary": "Local transportation leaders are preparing to draw up a document to gauge how ready Yavapai County is for electric vehicles. The blueprint will be overwhelmingly funded by federal dollars that are earmarked for carbon…"
+ },
+ {
+  "id": "48923a3365",
+  "title": "Main runway expansion at Prescott Regional Airport moves toward next phase",
+  "url": "https://www.dcourier.com/news/main-runway-expansion-at-prescott-regional-airport-moves-toward-next-phase/article_0559a6fe-2478-4956-9db8-34c2014a5fe1.html",
+  "source": "Daily Courier",
+  "category": "local",
+  "published": "2027-01-01T00:00-07:00",
+  "summary": "Prescott Regional Airport Director Rick Crider estimates the design phase of the airport’s main runway expansion project will start in 2028."
+ },
+ {
   "id": "eed52bdc0e",
   "title": "Upcoming Roundup Dr Closure & Detour",
   "url": "https://www.prescottvalley-az.gov/news_detail_T20_R771.php",
@@ -18,15 +45,6 @@
   "summary": "An empty chair sits in a room full of Veterans. A candle burned beside a single red rose on a small table set for one. A woman in a white jacket turned the wineglass upside down. Then she tipped the…"
  },
  {
-  "id": "2876745c1e",
-  "title": "Residents give big at memorial blood drive",
-  "url": "https://www.dcourier.com/news/residents-give-big-at-memorial-blood-drive/article_1c0d1eb0-b43c-40ce-84b5-1bff97b22e1b.html",
-  "source": "Daily Courier",
-  "category": "local",
-  "published": "2026-12-31T00:00-07:00",
-  "summary": "Dozens of Prescott residents gave a piece of themselves at a biannual memorial blood drive conducted in honor of Yavapai County Sheriff’s Office Sgt. Richard Lopez earlier this week."
- },
- {
   "id": "18982e0d1c",
   "title": "Prescott Palette: Foraging forward into 2027",
   "url": "https://www.dcourier.com/news/prescott-palette-foraging-forward-into-2027/article_2f42ecb9-59cd-4488-97d6-5cb280531d5f.html",
@@ -36,6 +54,15 @@
   "summary": "Pork, Salmon, Hoppin’ John, Collard Greens, Lentils, and Kielbasa are all said to symbolize prosperity, good luck, and wealth when consumed on the first day of the new year."
  },
  {
+  "id": "2876745c1e",
+  "title": "Residents give big at memorial blood drive",
+  "url": "https://www.dcourier.com/news/residents-give-big-at-memorial-blood-drive/article_1c0d1eb0-b43c-40ce-84b5-1bff97b22e1b.html",
+  "source": "Daily Courier",
+  "category": "local",
+  "published": "2026-12-31T00:00-07:00",
+  "summary": "Dozens of Prescott residents gave a piece of themselves at a biannual memorial blood drive conducted in honor of Yavapai County Sheriff’s Office Sgt. Richard Lopez earlier this week."
+ },
+ {
   "id": "d5c1efccc9",
   "title": "Tips for a safe and successful downtown New Year's Eve",
   "url": "https://www.dcourier.com/news/tips-for-a-safe-and-successful-downtown-new-years-eve/article_2e16303c-875c-4abd-b672-6766407ae01b.html",
@@ -43,6 +70,15 @@
   "category": "local",
   "published": "2026-12-30T14:45-07:00",
   "summary": "The big day has arrived, and Prescottonians are preparing to ring in the new year at the drop of a 6-foot neon cowboy boot. Now in its 16th year, the free annual event is sure to draw crowds to downtown’s…"
+ },
+ {
+  "id": "d21759b81c",
+  "title": "Could Prescott become a home to Advanced Air Mobility?",
+  "url": "https://www.dcourier.com/news/could-prescott-become-a-home-to-advanced-air-mobility/article_d5a77615-ec1b-4103-887a-0e5fe99dc5a5.html",
+  "source": "Daily Courier",
+  "category": "local",
+  "published": "2026-12-30T12:54-07:00",
+  "summary": "Prescott Regional Airport Director Rick Crider is pitching his airport as the perfect place to test and develop a novel form of flight travel called advanced air mobility."
  },
  {
   "id": "b8551555c0",
@@ -97,51 +133,6 @@
   "category": "local",
   "published": "2026-12-30T00:00-07:00",
   "summary": "With a super El Niño forecast for this winter, the Town of Chino Valley has launched a new Winter Weather & Snow Preparedness webpage to help residents prepare for winter conditions and quickly find important…"
- },
- {
-  "id": "4ffe4f8652",
-  "title": "Prescott earns 44th consecutive award for financial reporting",
-  "url": "https://www.dcourier.com/news/prescott-earns-44th-consecutive-award-for-financial-reporting/article_f8bde987-88ec-4f4e-adab-4294f898aa26.html",
-  "source": "Daily Courier",
-  "category": "local",
-  "published": "2026-12-29T14:56-07:00",
-  "summary": "Prescott may be frequently recognized for its longstanding rodeo, Christmas parades and boot drops, but it just received an award for another, less visible, tradition — fiscal reporting."
- },
- {
-  "id": "565a90486d",
-  "title": "Prescott’s Economic Director shares 2027 plans for aviation, healthcare and downtown",
-  "url": "https://www.dcourier.com/news/prescott-s-economic-director-shares-2027-plans-for-aviation-healthcare-and-downtown/article_632928b7-ae0d-493b-98e2-7da913d7595e.html",
-  "source": "Daily Courier",
-  "category": "local",
-  "published": "2026-12-29T12:53-07:00",
-  "summary": "Steve Prokopek, Prescott’s newest economic development director, has a big year ahead. Not only does he have to figure out a way to attract enough business to fuel the city’s impending infrastructure costs, but he has…"
- },
- {
-  "id": "538cd0f8f8",
-  "title": "Pre-Christmas crackdown yields 13 DUI arrests",
-  "url": "https://www.dcourier.com/news/pre-christmas-crackdown-yields-13-dui-arrests/article_356c7d66-3b17-4005-8010-9ed4a63f1828.html",
-  "source": "Daily Courier",
-  "category": "local",
-  "published": "2026-12-29T12:00-07:00",
-  "summary": "A targeted traffic enforcement operation involving four local law enforcement agencies resulted in 13 DUI arrests, the Prescott Valley Police Department announced on Monday, Dec. 21."
- },
- {
-  "id": "190b7b5046",
-  "title": "Prescottonians to perform in 2027 Rose Parade",
-  "url": "https://www.dcourier.com/news/prescottonians-to-perform-in-2027-rose-parade/article_19030f88-b20a-4b1f-944f-b45c637835c8.html",
-  "source": "Daily Courier",
-  "category": "local",
-  "published": "2026-12-29T10:55-07:00",
-  "summary": "Two young members of the Salvation Army Prescott Corps are visiting Pasadena to march in the Tournament of Roses Parade on Friday, Jan. 1."
- },
- {
-  "id": "caea0efd9f",
-  "title": "Yavapai County Superior Court extends trial deadline in alleged White Spar Trailhead murder",
-  "url": "https://www.dcourier.com/news/yavapai-county-superior-court-extends-trial-deadline-in-alleged-white-spar-trailhead-murder/article_4e460d0b-2d5e-45dd-ae4a-a6fd96975178.html",
-  "source": "Daily Courier",
-  "category": "local",
-  "published": "2026-12-29T07:30-07:00",
-  "summary": "The Yavapai County Superior Court granted a motion extending the deadline to prove probable cause in the case of Ashley Leiker’s, 28, alleged murder of her mother, Stephanie Leiker, 49, near the White Spar Trailhead in…"
  },
  {
   "id": "63a282822d",
@@ -303,15 +294,6 @@
   "source": "Town of Prescott Valley",
   "category": "city",
   "published": "2026-12-01T09:00-07:00",
-  "summary": ""
- },
- {
-  "id": "402ddaaa46",
-  "title": "Community Survey invitations are on the way!",
-  "url": "https://www.prescottvalley-az.gov/news_detail_T20_R724.php",
-  "source": "Town of Prescott Valley",
-  "category": "city",
-  "published": "2026-11-30T09:00-07:00",
   "summary": ""
  },
  {
