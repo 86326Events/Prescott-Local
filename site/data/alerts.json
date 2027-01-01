@@ -1,1 +1,8 @@
-[]
+[
+ {
+  "title": "Wind Advisory issued January 1 at 1:32PM MST until January 2 at 12:00AM MST by NWS Flagstaff AZ",
+  "url": "https://forecast.weather.gov/MapClick.php?lat=34.54&lon=-112.4685",
+  "source": "National Weather Service",
+  "severity": "moderate"
+ }
+]
