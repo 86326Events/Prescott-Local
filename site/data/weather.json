@@ -1,12 +1,12 @@
 {
- "updated": "2027-01-02T00:16-07:00",
+ "updated": "2027-01-02T02:54-07:00",
  "periods": [
   {
    "name": "Overnight",
    "temp": 33,
    "unit": "F",
    "short": "Rain And Snow Showers",
-   "wind": "S 23 mph",
+   "wind": "SW 23 mph",
    "isDaytime": false
   },
   {
