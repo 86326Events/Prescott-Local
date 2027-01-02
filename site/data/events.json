@@ -1,29 +1,5 @@
 [
  {
-  "id": "manual-first-day-hike-2027-01-01",
-  "title": "First Day Hike",
-  "date": "2027-01-01",
-  "end_date": null,
-  "time": "9:00 AM",
-  "location": "Meeting spot on the sign-up page",
-  "url": "https://www.rec.us/sections/a5c648c1-41b7-4f6d-be88-46fcf4a3c2f4",
-  "source": "City recreation",
-  "category": "Recreation",
-  "description": ""
- },
- {
-  "id": "b44d1c14b5",
-  "title": "Viewerie: Honoring Martin Luther King Jr. Day - \"I Have a Dream\"",
-  "date": "2027-01-02",
-  "end_date": null,
-  "time": "12:00 AM",
-  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
-  "url": "https://prescottpl.librarycalendar.com/event/viewerie-honoring-martin-luther-king-jr-day-i-have-dream-13720",
-  "source": "Prescott Public Library",
-  "category": "Community",
-  "description": "A historical and informative display about who Dr. Martin Luther King Jr. was and about the holiday on Monday, January 18, 2027 in honor of his ideals and service to others. This exhibit is curated…"
- },
- {
   "id": "c19fbd7b77",
   "title": "Casual Chess",
   "date": "2027-01-02",
@@ -2026,6 +2002,18 @@
   "source": "Prescott Public Library",
   "category": "Community",
   "description": "Book signing with Tim Parker."
+ },
+ {
+  "id": "f3914c727d",
+  "title": "Presidents' Day",
+  "date": "2027-02-15",
+  "end_date": null,
+  "time": "12:00 AM",
+  "location": "215 E Goodwin St, Prescott, AZ, 86303, US",
+  "url": "https://prescottpl.librarycalendar.com/event/presidents-day-6390",
+  "source": "Prescott Public Library",
+  "category": "Community",
+  "description": ""
  },
  {
   "id": "manual-ama-arenacross-2027-02-19",
